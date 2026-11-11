@@ -1,0 +1,155 @@
+{
+  "all": {
+    "2018_2024": {
+      "east": {
+        "SS": 0.28750150566687316,
+        "ci95": [
+          0.1878477453861518,
+          0.3743544074006311
+        ],
+        "half_passes_alone": true,
+        "mean_obs_minus_clim": 0.7084525935671444,
+        "mean_trend_minus_clim": 0.5868176652935657
+      },
+      "west": {
+        "SS": -0.42216847694267745,
+        "ci95": [
+          -0.5253231568774048,
+          -0.3017500327938558
+        ],
+        "half_passes_alone": false,
+        "mean_obs_minus_clim": -0.5238658206765795,
+        "mean_trend_minus_clim": 0.09438898423649754
+      }
+    },
+    "2018_2025": {
+      "east": {
+        "SS": 0.3351830935603113,
+        "ci95": [
+          0.2066203550720035,
+          0.4502929197029766
+        ],
+        "half_passes_alone": true,
+        "mean_obs_minus_clim": 0.7430533544104386,
+        "mean_trend_minus_clim": 0.5995745710608171
+      },
+      "west": {
+        "SS": -0.44219480125604815,
+        "ci95": [
+          -0.5183884704604964,
+          -0.3678005616574287
+        ],
+        "half_passes_alone": false,
+        "mean_obs_minus_clim": -0.5322439539567272,
+        "mean_trend_minus_clim": 0.09644091867642136
+      }
+    },
+    "2018_2025_no2024": {
+      "east": {
+        "SS": 0.31191520811212636,
+        "ci95": [
+          0.1909007550387367,
+          0.43006714581229044
+        ],
+        "half_passes_alone": true,
+        "mean_obs_minus_clim": 0.6295040791669301,
+        "mean_trend_minus_clim": 0.5904624955127803
+      },
+      "west": {
+        "SS": -0.5118530707527056,
+        "ci95": [
+          -0.5659038733491917,
+          -0.4575766339854048
+        ],
+        "half_passes_alone": false,
+        "mean_obs_minus_clim": -0.5764217933078906,
+        "mean_trend_minus_clim": 0.09497525121933292
+      }
+    }
+  },
+  "decision": {
+    "SS_east": 0.20703085417331735,
+    "SS_west": -0.11777819862217975,
+    "ci_east": [
+      0.11069539066648348,
+      0.2839439145041911
+    ],
+    "ci_west": [
+      -0.2009549595150213,
+      0.0009303980664684408
+    ],
+    "outcome": "NULL",
+    "rule": "EF1+ 2018-2025: SS_west>0 and SS_east>0 and both 95% lower bounds>0"
+  },
+  "ef1_plus": {
+    "2018_2024": {
+      "east": {
+        "SS": 0.15330639348028807,
+        "ci95": [
+          0.10117507566560147,
+          0.19506942941305527
+        ],
+        "half_passes_alone": true,
+        "mean_obs_minus_clim": 0.48455849085261765,
+        "mean_trend_minus_clim": 0.16713467933993262
+      },
+      "west": {
+        "SS": -0.10475786249796082,
+        "ci95": [
+          -0.1836425559354582,
+          0.01971827072042176
+        ],
+        "half_passes_alone": false,
+        "mean_obs_minus_clim": -0.045846607410584515,
+        "mean_trend_minus_clim": -0.11373561222022299
+      }
+    },
+    "2018_2025": {
+      "east": {
+        "SS": 0.20703085417331735,
+        "ci95": [
+          0.11069539066648348,
+          0.2839439145041911
+        ],
+        "half_passes_alone": true,
+        "mean_obs_minus_clim": 0.5266559299610856,
+        "mean_trend_minus_clim": 0.17076804193427897
+      },
+      "west": {
+        "SS": -0.11777819862217975,
+        "ci95": [
+          -0.2009549595150213,
+          0.0009303980664684408
+        ],
+        "half_passes_alone": false,
+        "mean_obs_minus_clim": -0.029423909131586753,
+        "mean_trend_minus_clim": -0.11595889731501025
+      }
+    },
+    "2018_2025_no2024": {
+      "east": {
+        "SS": 0.21162093458722075,
+        "ci95": [
+          0.10117507566560147,
+          0.30497981020701714
+        ],
+        "half_passes_alone": true,
+        "mean_obs_minus_clim": 0.4404032055724287,
+        "mean_trend_minus_clim": 0.1681727829383173
+      },
+      "west": {
+        "SS": -0.08753757694273823,
+        "ci95": [
+          -0.19258346235780577,
+          0.024034095891091733
+        ],
+        "half_passes_alone": false,
+        "mean_obs_minus_clim": -0.07240478011211972,
+        "mean_trend_minus_clim": -0.11432228233076441
+      }
+    }
+  },
+  "label": "POST-HOC FOLLOW-UP; original C2 NULL stands",
+  "prereg_sha256": "17b0e2ea0c4b6a30dca9f01d6aa76849a72d3283cecab4e67e02994481490972",
+  "schema": "alleyforge.sprint1.c2_posthoc"
+}

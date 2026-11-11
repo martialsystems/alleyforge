@@ -1,0 +1,10 @@
+numpy>=1.26
+scipy>=1.13
+matplotlib>=3.8
+pytest>=8.0
+xarray>=2024.0
+netCDF4>=1.6
+# Optional Stage B ERA5 ingest (not required for residual/transfer tests):
+# cdsapi>=0.7
+# gcsfs>=2024.0
+# zarr>=2.18

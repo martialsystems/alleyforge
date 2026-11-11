@@ -1,0 +1,6576 @@
+{
+  "download_bytes": 2705236846,
+  "rule": "00Z sounding reaching 500 hPa on >=80% of days in >=34 of 38 years; max 15 per side by qualifying soundings",
+  "schema": "alleyforge.sprint2.stations",
+  "selected": {
+    "east": [
+      "USM00072327",
+      "USM00072340",
+      "USM00072235",
+      "USM00072240",
+      "USM00072520",
+      "USM00072645",
+      "USM00072208"
+    ],
+    "west": [
+      "USM00072451",
+      "USM00072562",
+      "USM00072662",
+      "USM00072365",
+      "USM00072764",
+      "USM00072456",
+      "USM00072558",
+      "USM00072364",
+      "USM00072476",
+      "USM00072363",
+      "USM00072265",
+      "USM00072469",
+      "USM00072261"
+    ]
+  },
+  "stations": [
+    {
+      "elev": 10.1,
+      "eligible": false,
+      "first": 1926,
+      "id": "USM00072206",
+      "last": 2026,
+      "lat": 30.4839,
+      "lon": -81.7011,
+      "moves": [
+        1995.0
+      ],
+      "n_00z": 8280,
+      "name": "JACKSONVILLE/INTNL.; FL.",
+      "qualifying_soundings": 8248,
+      "qualifying_years": 23,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "FL",
+      "years": {
+        "1980": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1981": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1982": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1983": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1984": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1985": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1986": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1987": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1988": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1989": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1990": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1991": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1994": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1995": {
+          "frac": 0.9041095890410958,
+          "n_reach500": 330,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9836065573770492,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9534246575342465,
+          "n_reach500": 348,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9616438356164384,
+          "n_reach500": 351,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9836065573770492,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 86132402
+    },
+    {
+      "elev": 13.3,
+      "eligible": true,
+      "first": 1932,
+      "id": "USM00072208",
+      "last": 2026,
+      "lat": 32.895,
+      "lon": -80.0275,
+      "moves": [],
+      "n_00z": 12650,
+      "name": "CHARLESTON/MUN.; SC.",
+      "qualifying_soundings": 12547,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "SC",
+      "years": {
+        "1980": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9726775956284153,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.8958904109589041,
+          "n_reach500": 327,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.030136986301369864,
+          "n_reach500": 11,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.01366120218579235,
+          "n_reach500": 5,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9561643835616438,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9508196721311475,
+          "n_reach500": 348,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9123287671232877,
+          "n_reach500": 333,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9452054794520548,
+          "n_reach500": 345,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.8986301369863013,
+          "n_reach500": 328,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.907103825136612,
+          "n_reach500": 332,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.873972602739726,
+          "n_reach500": 319,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.8904109589041096,
+          "n_reach500": 325,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.8301369863013699,
+          "n_reach500": 303,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.8497267759562842,
+          "n_reach500": 311,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.915068493150685,
+          "n_reach500": 334,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9397260273972603,
+          "n_reach500": 343,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9315068493150684,
+          "n_reach500": 340,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.953551912568306,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9699453551912568,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 97781510
+    },
+    {
+      "elev": 52.8,
+      "eligible": false,
+      "first": 1940,
+      "id": "USM00072214",
+      "last": 2024,
+      "lat": 30.4461,
+      "lon": -84.2994,
+      "moves": [
+        1991.4166666666667,
+        2002.4166666666667
+      ],
+      "n_00z": 8942,
+      "name": "TALLAHASSEE/MUN.; FL.",
+      "qualifying_soundings": 8867,
+      "qualifying_years": 25,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "FL",
+      "years": {
+        "1980": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1981": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1982": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1983": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1984": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1985": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1986": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1987": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1988": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1989": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1990": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1991": {
+          "frac": 0.06575342465753424,
+          "n_reach500": 24,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.04918032786885246,
+          "n_reach500": 18,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9398907103825137,
+          "n_reach500": 344,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9232876712328767,
+          "n_reach500": 337,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.8904109589041096,
+          "n_reach500": 325,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9616438356164384,
+          "n_reach500": 351,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9398907103825137,
+          "n_reach500": 344,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.958904109589041,
+          "n_reach500": 350,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9453551912568307,
+          "n_reach500": 346,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 71971964
+    },
+    {
+      "elev": -999.9,
+      "eligible": false,
+      "first": 1938,
+      "id": "USM00072221",
+      "last": 2026,
+      "lat": 30.4833,
+      "lon": -86.5167,
+      "moves": [],
+      "n_00z": 506,
+      "name": "VALPARAISO/EGLIN AFB; FL.",
+      "qualifying_soundings": 0,
+      "qualifying_years": 0,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "FL",
+      "years": {
+        "1980": {
+          "frac": 0.14754098360655737,
+          "n_reach500": 54,
+          "qualifies": false
+        },
+        "1981": {
+          "frac": 0.07945205479452055,
+          "n_reach500": 29,
+          "qualifies": false
+        },
+        "1982": {
+          "frac": 0.07123287671232877,
+          "n_reach500": 26,
+          "qualifies": false
+        },
+        "1983": {
+          "frac": 0.06027397260273973,
+          "n_reach500": 22,
+          "qualifies": false
+        },
+        "1984": {
+          "frac": 0.00546448087431694,
+          "n_reach500": 2,
+          "qualifies": false
+        },
+        "1985": {
+          "frac": 0.024657534246575342,
+          "n_reach500": 9,
+          "qualifies": false
+        },
+        "1986": {
+          "frac": 0.038356164383561646,
+          "n_reach500": 14,
+          "qualifies": false
+        },
+        "1987": {
+          "frac": 0.038356164383561646,
+          "n_reach500": 14,
+          "qualifies": false
+        },
+        "1988": {
+          "frac": 0.08743169398907104,
+          "n_reach500": 32,
+          "qualifies": false
+        },
+        "1989": {
+          "frac": 0.0027397260273972603,
+          "n_reach500": 1,
+          "qualifies": false
+        },
+        "1990": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1991": {
+          "frac": 0.0027397260273972603,
+          "n_reach500": 1,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.01092896174863388,
+          "n_reach500": 4,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.00821917808219178,
+          "n_reach500": 3,
+          "qualifies": false
+        },
+        "1994": {
+          "frac": 0.0027397260273972603,
+          "n_reach500": 1,
+          "qualifies": false
+        },
+        "1995": {
+          "frac": 0.00821917808219178,
+          "n_reach500": 3,
+          "qualifies": false
+        },
+        "1996": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1997": {
+          "frac": 0.00821917808219178,
+          "n_reach500": 3,
+          "qualifies": false
+        },
+        "1998": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1999": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "2000": {
+          "frac": 0.060109289617486336,
+          "n_reach500": 22,
+          "qualifies": false
+        },
+        "2001": {
+          "frac": 0.0136986301369863,
+          "n_reach500": 5,
+          "qualifies": false
+        },
+        "2002": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "2003": {
+          "frac": 0.0027397260273972603,
+          "n_reach500": 1,
+          "qualifies": false
+        },
+        "2004": {
+          "frac": 0.0273224043715847,
+          "n_reach500": 10,
+          "qualifies": false
+        },
+        "2005": {
+          "frac": 0.0410958904109589,
+          "n_reach500": 15,
+          "qualifies": false
+        },
+        "2006": {
+          "frac": 0.10136986301369863,
+          "n_reach500": 37,
+          "qualifies": false
+        },
+        "2007": {
+          "frac": 0.1232876712328767,
+          "n_reach500": 45,
+          "qualifies": false
+        },
+        "2008": {
+          "frac": 0.26229508196721313,
+          "n_reach500": 96,
+          "qualifies": false
+        },
+        "2009": {
+          "frac": 0.052054794520547946,
+          "n_reach500": 19,
+          "qualifies": false
+        },
+        "2010": {
+          "frac": 0.052054794520547946,
+          "n_reach500": 19,
+          "qualifies": false
+        },
+        "2011": {
+          "frac": 0.0027397260273972603,
+          "n_reach500": 1,
+          "qualifies": false
+        },
+        "2012": {
+          "frac": 0.01639344262295082,
+          "n_reach500": 6,
+          "qualifies": false
+        },
+        "2013": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "2014": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "2015": {
+          "frac": 0.0027397260273972603,
+          "n_reach500": 1,
+          "qualifies": false
+        },
+        "2016": {
+          "frac": 0.01092896174863388,
+          "n_reach500": 4,
+          "qualifies": false
+        },
+        "2017": {
+          "frac": 0.010958904109589041,
+          "n_reach500": 4,
+          "qualifies": false
+        }
+      },
+      "zip_bytes": 22927058
+    },
+    {
+      "elev": 90.7,
+      "eligible": true,
+      "first": 1932,
+      "id": "USM00072235",
+      "last": 2026,
+      "lat": 32.3189,
+      "lon": -90.08,
+      "moves": [],
+      "n_00z": 13001,
+      "name": "JACKSON/ALLEN C. THOMPSON FIEL",
+      "qualifying_soundings": 12885,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "MS",
+      "years": {
+        "1980": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9123287671232877,
+          "n_reach500": 333,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.06027397260273973,
+          "n_reach500": 22,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.04371584699453552,
+          "n_reach500": 16,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9699453551912568,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9534246575342465,
+          "n_reach500": 348,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9397260273972603,
+          "n_reach500": 343,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9699453551912568,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.958904109589041,
+          "n_reach500": 350,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9699453551912568,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 101001597
+    },
+    {
+      "elev": 4.8,
+      "eligible": true,
+      "first": 1940,
+      "id": "USM00072240",
+      "last": 2026,
+      "lat": 30.1253,
+      "lon": -93.2161,
+      "moves": [],
+      "n_00z": 12941,
+      "name": "LAKE CHARLES/MUN.; LA.",
+      "qualifying_soundings": 12879,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "LA",
+      "years": {
+        "1980": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.8958904109589041,
+          "n_reach500": 327,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.915068493150685,
+          "n_reach500": 334,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.043835616438356165,
+          "n_reach500": 16,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.00819672131147541,
+          "n_reach500": 3,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9232876712328767,
+          "n_reach500": 337,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9836065573770492,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9452054794520548,
+          "n_reach500": 345,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.947945205479452,
+          "n_reach500": 346,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 105134027
+    },
+    {
+      "elev": 85.1,
+      "eligible": false,
+      "first": 1949,
+      "id": "USM00072248",
+      "last": 2026,
+      "lat": 32.4511,
+      "lon": -93.8414,
+      "moves": [
+        1995.0833333333333
+      ],
+      "n_00z": 8171,
+      "name": "SHREVEPORT/REG.; LA.",
+      "qualifying_soundings": 8139,
+      "qualifying_years": 23,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "LA",
+      "years": {
+        "1980": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1981": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1982": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1983": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1984": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1985": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1986": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1987": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1988": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1989": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1990": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1991": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1994": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1995": {
+          "frac": 0.8136986301369863,
+          "n_reach500": 297,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9699453551912568,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9561643835616438,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.947945205479452,
+          "n_reach500": 346,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9262295081967213,
+          "n_reach500": 339,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9205479452054794,
+          "n_reach500": 336,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9506849315068493,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 87526226
+    },
+    {
+      "elev": 195.2,
+      "eligible": false,
+      "first": 1937,
+      "id": "USM00072249",
+      "last": 2026,
+      "lat": 32.835,
+      "lon": -97.2986,
+      "moves": [
+        1994.5
+      ],
+      "n_00z": 8457,
+      "name": "FORT WORTH; TX.",
+      "qualifying_soundings": 8267,
+      "qualifying_years": 23,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "TX",
+      "years": {
+        "1980": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1981": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1982": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1983": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1984": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1985": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1986": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1987": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1988": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1989": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1990": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1991": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1994": {
+          "frac": 0.46301369863013697,
+          "n_reach500": 169,
+          "qualifies": false
+        },
+        "1995": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9506849315068493,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9672131147540983,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9616438356164384,
+          "n_reach500": 351,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 85470148
+    },
+    {
+      "elev": 314.0,
+      "eligible": true,
+      "first": 1954,
+      "id": "USM00072261",
+      "last": 2026,
+      "lat": 29.3744,
+      "lon": -100.9183,
+      "moves": [],
+      "n_00z": 12859,
+      "name": "DEL RIO/INT.; TX.",
+      "qualifying_soundings": 12821,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "TX",
+      "years": {
+        "1980": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.825136612021858,
+          "n_reach500": 302,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.8328767123287671,
+          "n_reach500": 304,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.03561643835616438,
+          "n_reach500": 13,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.03278688524590164,
+          "n_reach500": 12,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9506849315068493,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9754098360655737,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9506849315068493,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9262295081967213,
+          "n_reach500": 339,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9506849315068493,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9506849315068493,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9672131147540983,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 98115523
+    },
+    {
+      "elev": 874.9,
+      "eligible": true,
+      "first": 1930,
+      "id": "USM00072265",
+      "last": 2026,
+      "lat": 31.9425,
+      "lon": -102.1891,
+      "moves": [],
+      "n_00z": 12918,
+      "name": "MIDLAND/MIDLAND REG. AIRTERM",
+      "qualifying_soundings": 12843,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "TX",
+      "years": {
+        "1980": {
+          "frac": 0.9836065573770492,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9644808743169399,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9095890410958904,
+          "n_reach500": 332,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.07123287671232877,
+          "n_reach500": 26,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.04918032786885246,
+          "n_reach500": 18,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9726775956284153,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9561643835616438,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9342465753424658,
+          "n_reach500": 341,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9287671232876712,
+          "n_reach500": 339,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9616438356164384,
+          "n_reach500": 351,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9754098360655737,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.936986301369863,
+          "n_reach500": 342,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 95318482
+    },
+    {
+      "elev": 180.0,
+      "eligible": true,
+      "first": 1937,
+      "id": "USM00072327",
+      "last": 2026,
+      "lat": 36.2333,
+      "lon": -86.55,
+      "moves": [],
+      "n_00z": 12994,
+      "name": "NASHVILLE/METROPOLITAN; TN.",
+      "qualifying_soundings": 12963,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "TN",
+      "years": {
+        "1980": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9617486338797814,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9534246575342465,
+          "n_reach500": 348,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9178082191780822,
+          "n_reach500": 335,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.021917808219178082,
+          "n_reach500": 8,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.01366120218579235,
+          "n_reach500": 5,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9699453551912568,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 98511077
+    },
+    {
+      "elev": 173.2,
+      "eligible": true,
+      "first": 1947,
+      "id": "USM00072340",
+      "last": 2026,
+      "lat": 34.835,
+      "lon": -92.2594,
+      "moves": [],
+      "n_00z": 12988,
+      "name": "LITTLE ROCK/ADAMS FLD; AR.",
+      "qualifying_soundings": 12910,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "AR",
+      "years": {
+        "1980": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9754098360655737,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9041095890410958,
+          "n_reach500": 330,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.043835616438356165,
+          "n_reach500": 16,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.05737704918032787,
+          "n_reach500": 21,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9699453551912568,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9562841530054644,
+          "n_reach500": 350,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9205479452054794,
+          "n_reach500": 336,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9699453551912568,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 97551843
+    },
+    {
+      "elev": 344.9,
+      "eligible": false,
+      "first": 1974,
+      "id": "USM00072357",
+      "last": 2026,
+      "lat": 35.1808,
+      "lon": -97.4378,
+      "moves": [
+        2006.8333333333333
+      ],
+      "n_00z": 9663,
+      "name": "NORMAN/MAX WESTHEIMER A; OK.",
+      "qualifying_soundings": 9317,
+      "qualifying_years": 26,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "OK",
+      "years": {
+        "1980": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1981": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1982": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1983": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1984": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1985": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1986": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1987": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1988": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1989": {
+          "frac": 0.7561643835616438,
+          "n_reach500": 276,
+          "qualifies": false
+        },
+        "1990": {
+          "frac": 0.9178082191780822,
+          "n_reach500": 335,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.043835616438356165,
+          "n_reach500": 16,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.07923497267759563,
+          "n_reach500": 29,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9754098360655737,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9616438356164384,
+          "n_reach500": 351,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9561643835616438,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 81597661
+    },
+    {
+      "elev": 1095.0,
+      "eligible": true,
+      "first": 1932,
+      "id": "USM00072363",
+      "last": 2026,
+      "lat": 35.2331,
+      "lon": -101.7091,
+      "moves": [],
+      "n_00z": 12908,
+      "name": "AMARILLO/INTL.; TX.",
+      "qualifying_soundings": 12855,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "TX",
+      "years": {
+        "1980": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9068493150684932,
+          "n_reach500": 331,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.030136986301369864,
+          "n_reach500": 11,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.0273224043715847,
+          "n_reach500": 10,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9452054794520548,
+          "n_reach500": 345,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9178082191780822,
+          "n_reach500": 335,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9095890410958904,
+          "n_reach500": 332,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.953551912568306,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9561643835616438,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9617486338797814,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9506849315068493,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9534246575342465,
+          "n_reach500": 348,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 94982629
+    },
+    {
+      "elev": 1254.0,
+      "eligible": true,
+      "first": 1932,
+      "id": "USM00072364",
+      "last": 2026,
+      "lat": 31.8728,
+      "lon": -106.698,
+      "moves": [
+        1995.6666666666667,
+        1995.6666666666667
+      ],
+      "n_00z": 12947,
+      "name": "SANTA TERESA; NM.",
+      "qualifying_soundings": 12897,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "TX",
+      "years": {
+        "1980": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9315068493150684,
+          "n_reach500": 340,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9178082191780822,
+          "n_reach500": 335,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.021917808219178082,
+          "n_reach500": 8,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.04644808743169399,
+          "n_reach500": 17,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9590163934426229,
+          "n_reach500": 351,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.936986301369863,
+          "n_reach500": 342,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.915068493150685,
+          "n_reach500": 334,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9726775956284153,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9672131147540983,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9672131147540983,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 95170473
+    },
+    {
+      "elev": 1619.0,
+      "eligible": true,
+      "first": 1931,
+      "id": "USM00072365",
+      "last": 2026,
+      "lat": 35.0378,
+      "lon": -106.6219,
+      "moves": [],
+      "n_00z": 12977,
+      "name": "ALBUQUERQUE/INT.; NM.",
+      "qualifying_soundings": 12922,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "NM",
+      "years": {
+        "1980": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9699453551912568,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9178082191780822,
+          "n_reach500": 335,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.0547945205479452,
+          "n_reach500": 20,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.04918032786885246,
+          "n_reach500": 18,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9508196721311475,
+          "n_reach500": 348,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9342465753424658,
+          "n_reach500": 341,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9672131147540983,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9672131147540983,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 89796755
+    },
+    {
+      "elev": 322.7,
+      "eligible": false,
+      "first": 1943,
+      "id": "USM00072426",
+      "last": 2026,
+      "lat": 39.4214,
+      "lon": -83.8217,
+      "moves": [
+        1995.6666666666667
+      ],
+      "n_00z": 8026,
+      "name": "WILMINGTON; OH.",
+      "qualifying_soundings": 7887,
+      "qualifying_years": 22,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "OH",
+      "years": {
+        "1980": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1981": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1982": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1983": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1984": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1985": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1986": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1987": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1988": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1989": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1990": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1991": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1994": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1995": {
+          "frac": 0.2493150684931507,
+          "n_reach500": 91,
+          "qualifies": false
+        },
+        "1996": {
+          "frac": 0.9726775956284153,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9754098360655737,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9699453551912568,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9616438356164384,
+          "n_reach500": 351,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9397260273972603,
+          "n_reach500": 343,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9836065573770492,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9836065573770492,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 76752525
+    },
+    {
+      "elev": 391.1,
+      "eligible": false,
+      "first": 1939,
+      "id": "USM00072440",
+      "last": 2026,
+      "lat": 37.2347,
+      "lon": -93.4014,
+      "moves": [
+        1995.3333333333333
+      ],
+      "n_00z": 8156,
+      "name": "SPRINGFIELD/MUN.; MO.",
+      "qualifying_soundings": 7922,
+      "qualifying_years": 22,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "MO",
+      "years": {
+        "1980": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1981": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1982": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1983": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1984": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1985": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1986": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1987": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1988": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1989": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1990": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1991": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1994": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1995": {
+          "frac": 0.6054794520547945,
+          "n_reach500": 221,
+          "qualifies": false
+        },
+        "1996": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9426229508196722,
+          "n_reach500": 345,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9836065573770492,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 80189083
+    },
+    {
+      "elev": 786.4,
+      "eligible": true,
+      "first": 1940,
+      "id": "USM00072451",
+      "last": 2026,
+      "lat": 37.7614,
+      "lon": -99.9686,
+      "moves": [
+        1996.9166666666667
+      ],
+      "n_00z": 13022,
+      "name": "DODGE CITY/MUN.; KS.",
+      "qualifying_soundings": 12940,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "KS",
+      "years": {
+        "1980": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9068493150684932,
+          "n_reach500": 331,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.07123287671232877,
+          "n_reach500": 26,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.06557377049180328,
+          "n_reach500": 24,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9534246575342465,
+          "n_reach500": 348,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 90965306
+    },
+    {
+      "elev": 268.1,
+      "eligible": true,
+      "first": 1953,
+      "id": "USM00072456",
+      "last": 2026,
+      "lat": 39.0722,
+      "lon": -95.6305,
+      "moves": [],
+      "n_00z": 12972,
+      "name": "TOPEKA/MUN.; KS.",
+      "qualifying_soundings": 12909,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "KS",
+      "years": {
+        "1980": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9123287671232877,
+          "n_reach500": 333,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.0547945205479452,
+          "n_reach500": 20,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.01092896174863388,
+          "n_reach500": 4,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9616438356164384,
+          "n_reach500": 351,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9726775956284153,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9534246575342465,
+          "n_reach500": 348,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.958904109589041,
+          "n_reach500": 350,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9836065573770492,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9726775956284153,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.958904109589041,
+          "n_reach500": 350,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9754098360655737,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9534246575342465,
+          "n_reach500": 348,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9836065573770492,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 98090211
+    },
+    {
+      "elev": 1611.0,
+      "eligible": true,
+      "first": 1919,
+      "id": "USM00072469",
+      "last": 2022,
+      "lat": 39.7675,
+      "lon": -104.8694,
+      "moves": [],
+      "n_00z": 12905,
+      "name": "DENVER/STAPLETON INT.; CO.",
+      "qualifying_soundings": 12835,
+      "qualifying_years": 36,
+      "rrs_switch": 2008.75,
+      "side": "west",
+      "state": "CO",
+      "years": {
+        "1980": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9095890410958904,
+          "n_reach500": 332,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.07945205479452055,
+          "n_reach500": 29,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.03551912568306011,
+          "n_reach500": 13,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9726775956284153,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9561643835616438,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9506849315068493,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9616438356164384,
+          "n_reach500": 351,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9180327868852459,
+          "n_reach500": 336,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9506849315068493,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9262295081967213,
+          "n_reach500": 339,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9644808743169399,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 77176715
+    },
+    {
+      "elev": 1474.0,
+      "eligible": true,
+      "first": 1938,
+      "id": "USM00072476",
+      "last": 2026,
+      "lat": 39.12,
+      "lon": -108.525,
+      "moves": [],
+      "n_00z": 12884,
+      "name": "GRAND JUNCTION/WALKER FIELD; C",
+      "qualifying_soundings": 12857,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "CO",
+      "years": {
+        "1980": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.8849315068493151,
+          "n_reach500": 323,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.8657534246575342,
+          "n_reach500": 316,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.0136986301369863,
+          "n_reach500": 5,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.01092896174863388,
+          "n_reach500": 4,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9506849315068493,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9287671232876712,
+          "n_reach500": 339,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9562841530054644,
+          "n_reach500": 350,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9699453551912568,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9232876712328767,
+          "n_reach500": 337,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 91819019
+    },
+    {
+      "elev": 361.0,
+      "eligible": true,
+      "first": 1948,
+      "id": "USM00072520",
+      "last": 2026,
+      "lat": 40.5167,
+      "lon": -80.2167,
+      "moves": [],
+      "n_00z": 12961,
+      "name": "PITTSBURGH/GREATER PITTSBURGH",
+      "qualifying_soundings": 12876,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "PA",
+      "years": {
+        "1980": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9590163934426229,
+          "n_reach500": 351,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9232876712328767,
+          "n_reach500": 337,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.0547945205479452,
+          "n_reach500": 20,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.03551912568306011,
+          "n_reach500": 13,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.958904109589041,
+          "n_reach500": 350,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9562841530054644,
+          "n_reach500": 350,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9397260273972603,
+          "n_reach500": 343,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9617486338797814,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9617486338797814,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 94386597
+    },
+    {
+      "elev": 351.5,
+      "eligible": true,
+      "first": 1926,
+      "id": "USM00072558",
+      "last": 2026,
+      "lat": 41.32,
+      "lon": -96.3669,
+      "moves": [
+        1994.3333333333333,
+        1994.3333333333333
+      ],
+      "n_00z": 12981,
+      "name": "VALLEY; NE.",
+      "qualifying_soundings": 12902,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "NE",
+      "years": {
+        "1980": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9095890410958904,
+          "n_reach500": 332,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.04657534246575343,
+          "n_reach500": 17,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.01639344262295082,
+          "n_reach500": 6,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9754098360655737,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9561643835616438,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.958904109589041,
+          "n_reach500": 350,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.936986301369863,
+          "n_reach500": 342,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.947945205479452,
+          "n_reach500": 346,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9561643835616438,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 96952193
+    },
+    {
+      "elev": 848.8,
+      "eligible": true,
+      "first": 1930,
+      "id": "USM00072562",
+      "last": 2026,
+      "lat": 41.1328,
+      "lon": -100.7,
+      "moves": [],
+      "n_00z": 12980,
+      "name": "NORTH PLATTE/LEE BIRD; NE.",
+      "qualifying_soundings": 12933,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "NE",
+      "years": {
+        "1980": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9836065573770492,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.915068493150685,
+          "n_reach500": 334,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.024657534246575342,
+          "n_reach500": 9,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.01092896174863388,
+          "n_reach500": 4,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9506849315068493,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9534246575342465,
+          "n_reach500": 348,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9726775956284153,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9672131147540983,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 94504288
+    },
+    {
+      "elev": 209.3,
+      "eligible": true,
+      "first": 1940,
+      "id": "USM00072645",
+      "last": 2026,
+      "lat": 44.4986,
+      "lon": -88.1119,
+      "moves": [],
+      "n_00z": 12862,
+      "name": "GREEN BAY/A.-STRAUBEL; WI.",
+      "qualifying_soundings": 12773,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "WI",
+      "years": {
+        "1980": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9315068493150684,
+          "n_reach500": 340,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9205479452054794,
+          "n_reach500": 336,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9342465753424658,
+          "n_reach500": 341,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9178082191780822,
+          "n_reach500": 335,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.043835616438356165,
+          "n_reach500": 16,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.06284153005464481,
+          "n_reach500": 23,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9315068493150684,
+          "n_reach500": 340,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9452054794520548,
+          "n_reach500": 345,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9506849315068493,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.958904109589041,
+          "n_reach500": 350,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9453551912568307,
+          "n_reach500": 346,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9561643835616438,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 93668332
+    },
+    {
+      "elev": 290.2,
+      "eligible": false,
+      "first": 1937,
+      "id": "USM00072649",
+      "last": 2026,
+      "lat": 44.8497,
+      "lon": -93.5647,
+      "moves": [
+        1995.1666666666667
+      ],
+      "n_00z": 8067,
+      "name": "CHANHASSEN; MN.",
+      "qualifying_soundings": 7849,
+      "qualifying_years": 22,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "MN",
+      "years": {
+        "1980": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1981": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1982": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1983": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1984": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1985": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1986": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1987": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1988": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1989": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1990": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1991": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1994": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1995": {
+          "frac": 0.4958904109589041,
+          "n_reach500": 181,
+          "qualifies": false
+        },
+        "1996": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9508196721311475,
+          "n_reach500": 348,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9452054794520548,
+          "n_reach500": 345,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9616438356164384,
+          "n_reach500": 351,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.953551912568306,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9424657534246575,
+          "n_reach500": 344,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 76476711
+    },
+    {
+      "elev": 965.6,
+      "eligible": true,
+      "first": 1939,
+      "id": "USM00072662",
+      "last": 2026,
+      "lat": 44.0453,
+      "lon": -103.0569,
+      "moves": [
+        1995.8333333333333
+      ],
+      "n_00z": 12975,
+      "name": "RAPID CITY/REGIONAL AIRPORT; S",
+      "qualifying_soundings": 12929,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "SD",
+      "years": {
+        "1980": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 0.9972677595628415,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9095890410958904,
+          "n_reach500": 332,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.0273972602739726,
+          "n_reach500": 10,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.02459016393442623,
+          "n_reach500": 9,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.936986301369863,
+          "n_reach500": 342,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9452054794520548,
+          "n_reach500": 345,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9781420765027322,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9643835616438357,
+          "n_reach500": 352,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9890710382513661,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9836065573770492,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.9698630136986301,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 95063755
+    },
+    {
+      "elev": 506.2,
+      "eligible": true,
+      "first": 1932,
+      "id": "USM00072764",
+      "last": 2026,
+      "lat": 46.7717,
+      "lon": -100.7594,
+      "moves": [],
+      "n_00z": 12961,
+      "name": "BISMARCK/MUN.; ND.",
+      "qualifying_soundings": 12917,
+      "qualifying_years": 36,
+      "rrs_switch": null,
+      "side": "west",
+      "state": "ND",
+      "years": {
+        "1980": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1981": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1982": {
+          "frac": 1.0,
+          "n_reach500": 365,
+          "qualifies": true
+        },
+        "1983": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "1984": {
+          "frac": 1.0,
+          "n_reach500": 366,
+          "qualifies": true
+        },
+        "1985": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1986": {
+          "frac": 0.9561643835616438,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "1987": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1988": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "1989": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "1990": {
+          "frac": 0.9095890410958904,
+          "n_reach500": 332,
+          "qualifies": true
+        },
+        "1991": {
+          "frac": 0.01643835616438356,
+          "n_reach500": 6,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.02185792349726776,
+          "n_reach500": 8,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "1994": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "1995": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "1996": {
+          "frac": 0.9699453551912568,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9808743169398907,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9672131147540983,
+          "n_reach500": 354,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.947945205479452,
+          "n_reach500": 346,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.9836065573770492,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9863013698630136,
+          "n_reach500": 360,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9754098360655737,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9753424657534246,
+          "n_reach500": 356,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 96921958
+    },
+    {
+      "elev": 230.5,
+      "eligible": false,
+      "first": 1935,
+      "id": "USM00074455",
+      "last": 2026,
+      "lat": 41.6114,
+      "lon": -90.5817,
+      "moves": [
+        1995.0833333333333
+      ],
+      "n_00z": 8183,
+      "name": "QUAD CITY; IA.",
+      "qualifying_soundings": 7859,
+      "qualifying_years": 22,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "IA",
+      "years": {
+        "1980": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1981": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1982": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1983": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1984": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1985": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1986": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1987": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1988": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1989": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1990": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1991": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1994": {
+          "frac": 0.0,
+          "n_reach500": 0,
+          "qualifies": false
+        },
+        "1995": {
+          "frac": 0.7972602739726027,
+          "n_reach500": 291,
+          "qualifies": false
+        },
+        "1996": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "1997": {
+          "frac": 0.9726027397260274,
+          "n_reach500": 355,
+          "qualifies": true
+        },
+        "1998": {
+          "frac": 0.958904109589041,
+          "n_reach500": 350,
+          "qualifies": true
+        },
+        "1999": {
+          "frac": 0.9424657534246575,
+          "n_reach500": 344,
+          "qualifies": true
+        },
+        "2000": {
+          "frac": 0.9480874316939891,
+          "n_reach500": 347,
+          "qualifies": true
+        },
+        "2001": {
+          "frac": 0.9671232876712329,
+          "n_reach500": 353,
+          "qualifies": true
+        },
+        "2002": {
+          "frac": 0.9808219178082191,
+          "n_reach500": 358,
+          "qualifies": true
+        },
+        "2003": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2004": {
+          "frac": 0.9344262295081968,
+          "n_reach500": 342,
+          "qualifies": true
+        },
+        "2005": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2006": {
+          "frac": 0.9780821917808219,
+          "n_reach500": 357,
+          "qualifies": true
+        },
+        "2007": {
+          "frac": 0.9561643835616438,
+          "n_reach500": 349,
+          "qualifies": true
+        },
+        "2008": {
+          "frac": 0.994535519125683,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2009": {
+          "frac": 0.9945205479452055,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2010": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.9972602739726028,
+          "n_reach500": 364,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.9863387978142076,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2013": {
+          "frac": 0.9835616438356164,
+          "n_reach500": 359,
+          "qualifies": true
+        },
+        "2014": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        },
+        "2015": {
+          "frac": 0.9917808219178083,
+          "n_reach500": 362,
+          "qualifies": true
+        },
+        "2016": {
+          "frac": 0.9918032786885246,
+          "n_reach500": 363,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.989041095890411,
+          "n_reach500": 361,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 80766523
+    },
+    {
+      "elev": 3.0,
+      "eligible": false,
+      "first": 1950,
+      "id": "USM00074794",
+      "last": 2026,
+      "lat": 28.4667,
+      "lon": -80.55,
+      "moves": [],
+      "n_00z": 5119,
+      "name": "CAPE KENNEDY",
+      "qualifying_soundings": 1341,
+      "qualifying_years": 4,
+      "rrs_switch": null,
+      "side": "east",
+      "state": "FL",
+      "years": {
+        "1980": {
+          "frac": 0.03278688524590164,
+          "n_reach500": 12,
+          "qualifies": false
+        },
+        "1981": {
+          "frac": 0.04657534246575343,
+          "n_reach500": 17,
+          "qualifies": false
+        },
+        "1982": {
+          "frac": 0.04657534246575343,
+          "n_reach500": 17,
+          "qualifies": false
+        },
+        "1983": {
+          "frac": 0.024657534246575342,
+          "n_reach500": 9,
+          "qualifies": false
+        },
+        "1984": {
+          "frac": 0.02459016393442623,
+          "n_reach500": 9,
+          "qualifies": false
+        },
+        "1985": {
+          "frac": 0.01643835616438356,
+          "n_reach500": 6,
+          "qualifies": false
+        },
+        "1986": {
+          "frac": 0.09863013698630137,
+          "n_reach500": 36,
+          "qualifies": false
+        },
+        "1987": {
+          "frac": 0.005479452054794521,
+          "n_reach500": 2,
+          "qualifies": false
+        },
+        "1988": {
+          "frac": 0.040983606557377046,
+          "n_reach500": 15,
+          "qualifies": false
+        },
+        "1989": {
+          "frac": 0.10410958904109589,
+          "n_reach500": 38,
+          "qualifies": false
+        },
+        "1990": {
+          "frac": 0.273972602739726,
+          "n_reach500": 100,
+          "qualifies": false
+        },
+        "1991": {
+          "frac": 0.3287671232876712,
+          "n_reach500": 120,
+          "qualifies": false
+        },
+        "1992": {
+          "frac": 0.3224043715846995,
+          "n_reach500": 118,
+          "qualifies": false
+        },
+        "1993": {
+          "frac": 0.2958904109589041,
+          "n_reach500": 108,
+          "qualifies": false
+        },
+        "1994": {
+          "frac": 0.16986301369863013,
+          "n_reach500": 62,
+          "qualifies": false
+        },
+        "1995": {
+          "frac": 0.25205479452054796,
+          "n_reach500": 92,
+          "qualifies": false
+        },
+        "1996": {
+          "frac": 0.28415300546448086,
+          "n_reach500": 104,
+          "qualifies": false
+        },
+        "1997": {
+          "frac": 0.3041095890410959,
+          "n_reach500": 111,
+          "qualifies": false
+        },
+        "1998": {
+          "frac": 0.4602739726027397,
+          "n_reach500": 168,
+          "qualifies": false
+        },
+        "1999": {
+          "frac": 0.27945205479452057,
+          "n_reach500": 102,
+          "qualifies": false
+        },
+        "2000": {
+          "frac": 0.6912568306010929,
+          "n_reach500": 253,
+          "qualifies": false
+        },
+        "2001": {
+          "frac": 0.7232876712328767,
+          "n_reach500": 264,
+          "qualifies": false
+        },
+        "2002": {
+          "frac": 0.6547945205479452,
+          "n_reach500": 239,
+          "qualifies": false
+        },
+        "2003": {
+          "frac": 0.6712328767123288,
+          "n_reach500": 245,
+          "qualifies": false
+        },
+        "2004": {
+          "frac": 0.5327868852459017,
+          "n_reach500": 195,
+          "qualifies": false
+        },
+        "2005": {
+          "frac": 0.4794520547945205,
+          "n_reach500": 175,
+          "qualifies": false
+        },
+        "2006": {
+          "frac": 0.4410958904109589,
+          "n_reach500": 161,
+          "qualifies": false
+        },
+        "2007": {
+          "frac": 0.6383561643835617,
+          "n_reach500": 233,
+          "qualifies": false
+        },
+        "2008": {
+          "frac": 0.6693989071038251,
+          "n_reach500": 245,
+          "qualifies": false
+        },
+        "2009": {
+          "frac": 0.6602739726027397,
+          "n_reach500": 241,
+          "qualifies": false
+        },
+        "2010": {
+          "frac": 0.9287671232876712,
+          "n_reach500": 339,
+          "qualifies": true
+        },
+        "2011": {
+          "frac": 0.8575342465753425,
+          "n_reach500": 313,
+          "qualifies": true
+        },
+        "2012": {
+          "frac": 0.01366120218579235,
+          "n_reach500": 5,
+          "qualifies": false
+        },
+        "2013": {
+          "frac": 0.0027397260273972603,
+          "n_reach500": 1,
+          "qualifies": false
+        },
+        "2014": {
+          "frac": 0.005479452054794521,
+          "n_reach500": 2,
+          "qualifies": false
+        },
+        "2015": {
+          "frac": 0.7095890410958904,
+          "n_reach500": 259,
+          "qualifies": false
+        },
+        "2016": {
+          "frac": 0.9426229508196722,
+          "n_reach500": 345,
+          "qualifies": true
+        },
+        "2017": {
+          "frac": 0.9424657534246575,
+          "n_reach500": 344,
+          "qualifies": true
+        }
+      },
+      "zip_bytes": 52514255
+    }
+  ],
+  "status": {
+    "east": "below_10",
+    "west": "ok"
+  }
+}

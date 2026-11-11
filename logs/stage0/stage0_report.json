@@ -1,0 +1,80 @@
+{
+  "n_tornadoes": 43199,
+  "n_ef1_plus": 19049,
+  "year_start": 1979,
+  "year_end": 2017,
+  "stp": {
+    "status": "ok",
+    "source": "NARR_PSL",
+    "year_start": 1979,
+    "year_end": 2017,
+    "srh": "NARR hlcy 0-3 km (proxy for SRH01)",
+    "bwd": "10 m to 500 hPa (proxy for BWD06)",
+    "cin_mask": "abs(CIN) >= 50 J kg-1",
+    "formula": "STP=(SBCAPE/1500)*((2000-SBLCL)/1000)*(SRH/150)*(BWD/20)",
+    "day_window": "12-12 UTC diurnal max, annual sum",
+    "west_mean_slope": -0.1541394246078601,
+    "east_mean_slope": 0.43205251128597166,
+    "east_minus_west": 0.5861919358938318,
+    "sign_pattern": true,
+    "eastward_contrast": true,
+    "plains_mean_slope": -0.21632623864879377,
+    "valley_mean_slope": 0.5098744845473253,
+    "n_west_negative": 275,
+    "n_east_positive": 291,
+    "regional_sign": true
+  },
+  "stp_note": "NARR annual accumulated diurnal-max STP, 1979-2017.",
+  "all": {
+    "west_mean_slope": 0.004103868879847718,
+    "east_mean_slope": 0.025513811534502853,
+    "east_minus_west": 0.021409942654655133,
+    "sign_pattern": false,
+    "eastward_contrast": true,
+    "n_events": 43199
+  },
+  "ef1_plus": {
+    "west_mean_slope": -0.004964517635879681,
+    "east_mean_slope": 0.007266725188692713,
+    "east_minus_west": 0.012231242824572395,
+    "sign_pattern": true,
+    "eastward_contrast": true,
+    "n_events": 19049
+  },
+  "outbreak_gpd": {
+    "full": {
+      "threshold": 15.0,
+      "n_exceed": 631,
+      "xi": 0.11154130414912458,
+      "sigma": 12.219260308042843,
+      "mean_excess": 13.767036450079239
+    },
+    "early": {
+      "threshold": 13.0,
+      "n_exceed": 307,
+      "xi": 0.024039439606867854,
+      "sigma": 10.131163647888041,
+      "mean_excess": 10.381107491856678
+    },
+    "late": {
+      "threshold": 16.59999999999991,
+      "n_exceed": 350,
+      "xi": 0.13330421903522738,
+      "sigma": 13.616659427633502,
+      "mean_excess": 15.711428571428662
+    },
+    "early_years": [
+      1979,
+      1997
+    ],
+    "late_years": [
+      1998,
+      2017
+    ],
+    "quantile": 0.9
+  },
+  "eastward_contrast": true,
+  "ef1_sign_pattern": true,
+  "gate_pass": true,
+  "stp_regional_sign": true
+}

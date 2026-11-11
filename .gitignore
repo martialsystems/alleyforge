@@ -1,0 +1,23 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Downloaded and intermediate data (public sources; re-created by the scripts)
+data/raw/
+data/interim/
+
+# Working copies of frozen inputs and re-run outputs
+outputs/
+results_check/
+
+# Credentials
+.cdsapirc
+
+# OS
+.DS_Store
+
+# Status files written by some unit tests
+logs/stage_b/

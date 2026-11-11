@@ -1,0 +1,85 @@
+{
+  "four_slot_T1": {
+    "era5": {
+      "bwd": {
+        "east_mean_slope": 0.0749829930193338,
+        "east_minus_west": -0.2244079248502256,
+        "sign_pattern": false,
+        "west_mean_slope": 0.2993909178695594
+      },
+      "cape": {
+        "east_mean_slope": -0.2566459973286799,
+        "east_minus_west": -0.1776185166213395,
+        "sign_pattern": false,
+        "west_mean_slope": -0.07902748070734036
+      },
+      "lcl": {
+        "east_mean_slope": -0.025736671880705848,
+        "east_minus_west": 0.472728958695997,
+        "sign_pattern": false,
+        "west_mean_slope": -0.49846563057670285
+      },
+      "srh": {
+        "east_mean_slope": 0.09267066767065493,
+        "east_minus_west": -0.037698656164898925,
+        "sign_pattern": false,
+        "west_mean_slope": 0.13036932383555386
+      }
+    },
+    "era5_srh_note": "INVALID: ERA5 srh built with sign-inverted srh_layer",
+    "proxy": {
+      "bwd": {
+        "east_mean_slope": 0.1448045000092553,
+        "east_minus_west": -0.22540466545727375,
+        "sign_pattern": false,
+        "west_mean_slope": 0.37020916546652904
+      },
+      "cape": {
+        "east_mean_slope": 0.46249190928267486,
+        "east_minus_west": 0.7485139712837228,
+        "sign_pattern": true,
+        "west_mean_slope": -0.2860220620010479
+      },
+      "lcl": {
+        "east_mean_slope": 0.23016761159722368,
+        "east_minus_west": 0.6737134147028794,
+        "sign_pattern": true,
+        "west_mean_slope": -0.4435458031056557
+      },
+      "srh": {
+        "east_mean_slope": 1.1716784829553546,
+        "east_minus_west": -0.38000465829997454,
+        "sign_pattern": false,
+        "west_mean_slope": 1.5516831412553291
+      }
+    }
+  },
+  "outcome": "UNAVAILABLE",
+  "schema": "alleyforge.sprint1.c4",
+  "swaps": {},
+  "validation": {
+    "P_proxy": {
+      "east_boxmean_slope": 0.007526841405472803,
+      "east_boxmean_slope_ci95": [
+        0.004174773690828163,
+        0.010352304976639781
+      ],
+      "east_mean_slope": 0.007613301451821226,
+      "east_minus_west": 0.011585514101186235,
+      "sign_pattern": true,
+      "west_boxmean_slope": -0.0037238853029665157,
+      "west_boxmean_slope_ci95": [
+        -0.006326423171311394,
+        -0.0007993908632768937
+      ],
+      "west_mean_slope": -0.003972212649365008
+    },
+    "passes": false,
+    "rule": "P_proxy west<0<east and r>=0.6",
+    "slope_map_r_vs_proxy_stp": 0.49835316021590603
+  },
+  "years": [
+    1980,
+    2017
+  ]
+}

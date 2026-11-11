@@ -1,0 +1,112 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>AlleyForge sprint 1 report: C2, C1 and C4 results</title><style>
+@page { size: A4; margin: 22mm 20mm 22mm 20mm; }
+body { font-family: "DejaVu Serif", serif; font-size: 10pt; line-height: 1.42; color:#111; }
+h1,h2,h3,.tb { font-family: "DejaVu Sans", sans-serif; }
+h1 { text-align:center; font-size: 21pt; margin: 30px 0 6px; }
+.sub { text-align:center; font-family:"DejaVu Sans"; font-size:10.5pt; color:#333; margin:2px 0; }
+.status { text-align:center; font-family:"DejaVu Sans"; font-weight:bold; font-size:10pt; margin:8px 0 18px; color:#7a1f1f;}
+h2 { font-size: 14pt; margin: 22px 0 6px; border-bottom: 1px solid #999; padding-bottom: 2px; page-break-after: avoid; }
+h3 { font-size: 11pt; margin: 14px 0 4px; page-break-after: avoid; }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: 8.6pt; background:#f3f3f3; padding:0 2px; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0 10px; font-size: 8.6pt; page-break-inside: avoid; }
+th, td { border: 1px solid #777; padding: 3px 5px; vertical-align: top; text-align:left; }
+th { background: #d9d9d9; font-family:"DejaVu Sans"; }
+figure { margin: 10px 0; text-align:center; page-break-inside: avoid; }
+figure img { max-width: 100%; }
+figcaption { font-size: 8.6pt; color:#333; text-align:left; margin-top:3px; }
+.toc a { color:#123d7a; text-decoration:none; } .toc li { margin: 1px 0; }
+.box { border:1px solid #777; background:#f6f6f6; padding:6px 9px; margin:8px 0; }
+.small { font-size:8.6pt; color:#444; }
+.copy { text-align:center; font-size:8pt; color:#555; margin-top: 18px;}
+a { color:#123d7a; }
+.pb { page-break-before: always; }
+</style></head><body>
+<h1>AlleyForge sprint 1 report</h1>
+<p class="sub">Pre-registered tests C2 (out-of-sample reports), C1 (NARR break at 2003) and C4 (ingredient swap)</p>
+<p class="sub">Project: AlleyForge (martialsystems/tornado_alley_pinn) &middot; local branch research/sprint1 on a Windows workstation &middot; base 70ae4d5</p>
+<p class="sub">Date: Monday 9 November 2026</p>
+<p class="status">Status: draft for author review &middot; results final for the pre-registered rules; nothing pushed</p>
+
+<h2 id="s1">1. Summary</h2>
+<div class="box">
+<p><b>C2, out-of-sample report trend (primary, EF1+, 2018–2025): NULL.</b> The 1979–2017 trend map does not beat climatology in both halves. West: SS = -0.218, 95% CI [-0.335, -0.038], so the trend forecast is worse than climatology. East: SS = +0.077, CI [-0.001, +0.134], whose lower bound sits just below 0 (permutation p = 0.007). Reports west of 95°W returned to their 1979–2017 mean instead of continuing down. Reports east of 95°W rose well above even the extended trend.</p>
+<p><b>C1, step at 2003 in NARR-proxy minus ERA5: PARTIAL.</b> Condition A passes: there is a large step in CAPE and LCL east of 95°W (+1.48 and +1.61 SD, BH q = 0.0004) and in CAPE west (−0.56 SD, q = 0.046). Condition B fails on both parts. The proxy STP dipole is absent in 1980–2002 but present in 2003–2017, so it does not vanish in both epochs. Removing the step erases the proxy CAPE contrast (112% of it), but it removes only 49.9% of the LCL contrast against the 50% threshold. 2003 is also not uniquely the break year: placebo years near 2002–2004 score as high.</p>
+<p><b>C4, ingredient swap: UNAVAILABLE.</b> The annual factor index reproduces the proxy sign, but its slope map correlates with proxy STP at r = 0.498, below the pre-registered 0.6, so no swap is interpreted.</p>
+<p><b>NARR-true scale problem: cause found.</b> <code>stage_b.layers.srh_layer</code> returns SRH with the wrong sign. Because SRH is floored at 0, every true-layer STP keeps only backing-profile helicity. That affects NARR-true, ERA5-true and the ERA5 <code>srh</code> factor. The logged result that "both true-layer products miss the 95°W dipole" therefore rests on a defective SRH term and should be withdrawn until a re-ingest.</p>
+</div>
+
+<h2 id="s2">2. Setup and pre-registration</h2>
+<ul>
+<li>Machine: Windows 11 workstation. Python 3.12.10 and MinGit 2.56.0 were installed with winget at user scope; the full Git.Git installer needed administrator rights and was cancelled. Packages: numpy 2.5.4, scipy 1.18.1, matplotlib 3.11.2, xarray 2026.9.0, netCDF4 1.7.5. All installed without errors.</li>
+<li>Code: the server bundle (HEAD 70ae4d5) plus its uncommitted diff, the server working-tree files and the earlier workstation's data, outputs and logs, all from the 9 Nov kit. The server's ERA5 term_split files were kept. The workstation copies were extracted without overwriting.</li>
+<li>Pre-registration: <code>logs/research/sprint1/preregistration.md</code>, sha256 <code>f0df18db5443bc51a5ae966ec66699c0072a261f87be0eb19ab69d69f3103635</code>. It was committed, with only the two check scripts, as 9e020e5 at 19:42 CST, before any C2, C1 or C4 statistic was computed. The file's own text says "about 19:50 CST"; the commit time is the authoritative one.</li>
+<li>Only two checks preceded it: the data inventory and the SRH sign check. Both are recorded in its Section 0.</li>
+<li>Reruns: all four steps ran three times (two scratch folders and the final folder). Every result JSON was byte-identical across the three runs, and the C2 arrays were equal. Each run took about 20–40 s at below-normal priority.</li>
+</ul>
+
+<h2 id="s3">3. NARR-true scale problem</h2>
+<p>The 1980–2017 means are: proxy STP 60.5, ERA5-true STP 7.18 and NARR-true STP 3.18. The factor grids point to SRH, not CAPE or shear. Proxy and ERA5 are close on CAPE (124 against 94), LCL (575 against 597) and BWD (381 against 418). On SRH, the proxy's 434 compares with ERA5's 63.</p>
+<p>A textbook veering hodograph gives SRH = −160 m² s⁻² from <code>srh_layer</code>, where the Davies-Jones (MetPy) convention gives +160. The code computes Σ(r<sub>i</sub>×r<sub>i+1</sub>), which is the negative of the standard Σ[(u<sub>i+1</sub>−c<sub>x</sub>)(v<sub>i</sub>−c<sub>y</sub>) − (u<sub>i</sub>−c<sub>x</sub>)(v<sub>i+1</sub>−c<sub>y</sub>)]. <code>stp_factor_fields</code> floors SRH at 0, so supercell-favourable veering profiles contribute nothing. The existing test only checks that SRH is nonzero.</p>
+<p>The fix is to reverse the sign of the cross product in <code>srh_layer</code> and add a sign test. I did not apply it: the raw winds were deleted after reduction, so corrected NARR-true and ERA5 products need a re-ingest. NARR-true was not used in any test here. All NARR quantities below are the Stage 0 proxy.</p>
+
+<h2 id="s4">4. Baselines</h2>
+<p>All 8 logged baselines reproduced, and the C2 report slope maps match <code>outputs/stage0/report_slopes_*.npz</code> to 9e-16. The ERA5 correlations reproduce a diagnosis made on a product now known to be defective.</p>
+<table><tr><th>Quantity</th><th>Recomputed</th><th>Logged</th><th>Check</th></tr><tr><td>era5_clim_r</td><td>+0.80051</td><td>+0.80051</td><td>pass</td></tr><tr><td>era5_slope_r</td><td>+0.12774</td><td>+0.12774</td><td>pass</td></tr><tr><td>proxy_east</td><td>+0.43205</td><td>+0.43205</td><td>pass</td></tr><tr><td>proxy_west</td><td>-0.15414</td><td>-0.15414</td><td>pass</td></tr><tr><td>term_cape_east</td><td>+0.49035</td><td>+0.49035</td><td>pass</td></tr><tr><td>term_cape_west</td><td>-0.24756</td><td>-0.24756</td><td>pass</td></tr><tr><td>term_lcl_east</td><td>+0.19604</td><td>+0.19604</td><td>pass</td></tr><tr><td>term_lcl_west</td><td>-0.42534</td><td>-0.42534</td><td>pass</td></tr></table>
+
+<h2 id="s5">5. C2: did the report trend persist out of sample?</h2>
+<p>Data: SPC report database, 1° cells, Gaussian smoothing σ = 1°. Forecasts were fitted on 1979–2017 and scored on 2018–2025. SS = 1 − MSE<sub>trend</sub>/MSE<sub>clim</sub>. Intervals come from a circular block bootstrap (block 3, 10,000 resamples); p-values from an exact permutation over 40,320 year orders. These are statements about the report database, not tornado counts.</p>
+<table><tr><th>Set</th><th>Years</th><th>SS west [95% CI]</th><th>perm p</th><th>SS east [95% CI]</th><th>perm p</th><th>SS Kansas box</th></tr><tr><td>EF1+ (primary set)</td><td>2018–2025</td><td>-0.218 [-0.335, -0.038]</td><td>0.935</td><td>+0.077 [-0.001, +0.134]</td><td>0.007</td><td>+0.013</td></tr><tr><td>EF1+ (primary set)</td><td>2018–2024</td><td>-0.193 [-0.316, +0.021]</td><td>–</td><td>+0.028 [-0.008, +0.063]</td><td>–</td><td>+0.004</td></tr><tr><td>EF1+ (primary set)</td><td>2018–2025 without 2024</td><td>-0.165 [-0.321, +0.021]</td><td>–</td><td>+0.090 [-0.008, +0.168]</td><td>–</td><td>+0.034</td></tr><tr><td>All ratings</td><td>2018–2025</td><td>-0.180 [-0.212, -0.148]</td><td>0.473</td><td>+0.280 [+0.192, +0.368]</td><td>0.042</td><td>-1.347</td></tr><tr><td>All ratings</td><td>2018–2024</td><td>-0.163 [-0.216, -0.106]</td><td>–</td><td>+0.235 [+0.180, +0.282]</td><td>–</td><td>-1.288</td></tr><tr><td>All ratings</td><td>2018–2025 without 2024</td><td>-0.207 [-0.242, -0.163]</td><td>–</td><td>+0.275 [+0.178, +0.365]</td><td>–</td><td>-1.400</td></tr><tr><td>EF1+ tornado days</td><td>2018–2025</td><td>-0.335 [-0.640, +0.025]</td><td>0.938</td><td>+0.015 [-0.138, +0.107]</td><td>0.012</td><td>+0.087</td></tr><tr><td>EF1+ tornado days</td><td>2018–2024</td><td>-0.260 [-0.550, +0.087]</td><td>–</td><td>-0.079 [-0.162, -0.001]</td><td>–</td><td>+0.078</td></tr><tr><td>EF1+ tornado days</td><td>2018–2025 without 2024</td><td>-0.201 [-0.511, +0.087]</td><td>–</td><td>+0.050 [-0.147, +0.162]</td><td>–</td><td>+0.175</td></tr></table>
+<figure><img src="fig_c2.png" alt="West and east EF1+ report series with trend and climatology forecasts"><figcaption>Figure 1. Mean smoothed EF1+ reports per 1° cell, west and east of 95°W, with the 1979–2017 trend forecast (mean of per-cell Theil-Sen fits, floored at 0) and the 1979–2017 mean. The shaded band is the out-of-sample period 2018–2025.</figcaption></figure>
+<p><b>Pre-registered decision: NULL.</b> The rule needed SS &gt; 0 with a lower bound &gt; 0 in both halves. The west fails outright and the east lower bound is -0.0007.</p>
+<p>Secondary results, which are not gates:</p>
+<ul>
+<li>The out-of-sample anomaly sign still holds: west -0.029 &lt; 0 &lt; east +0.527 reports per cell.</li>
+<li>The all-ratings east SS is +0.28 with a CI excluding 0.</li>
+<li>The cell-map FDR found 0 of 600 cells significant.</li>
+<li>Kansas is near 0 for EF1+ but strongly negative for all ratings, consistent with a reporting effect.</li>
+</ul>
+<p>Reading: the east-of-95°W increase continued, faster than the trend implied, while the western decrease relaxed back to climatology. The western part fits the relaxation reported by Graber et al. (2024).</p>
+
+<h2 id="s6">6. C1: is the proxy dipole a step at the 2003 R-CDAS switch?</h2>
+<p>Series: box means of the raw annual factor grids for 1980–2017, each source z-scored, and D = z(proxy) − z(ERA5). Δ is the mean of D after the break minus before it. p comes from a circular block bootstrap of residuals (block 4, 10,000 resamples), and BH correction is applied over the 4 primary tests.</p>
+<table><tr><th>Series</th><th>Δ 2003 [95% CI] (SD)</th><th>p</th><th>BH q</th><th>Passes A</th><th>Δ 2008</th><th>Placebo share ≥ |Δ2003|</th><th>Pettitt break</th><th>Sen slope proxy / ERA5</th></tr><tr><td>cape, west</td><td>-0.56 [-1.12, -0.06]</td><td>0.0347</td><td>0.0463</td><td>yes</td><td>-0.86</td><td>0.32 (max 2011)</td><td>2009 (p≈2.9e-02)</td><td>-0.287 / -0.075</td></tr><tr><td>cape, east</td><td>+1.48 [+0.89, +1.98]</td><td>0.0001</td><td>0.0004</td><td>yes</td><td>+1.17</td><td>0.24 (max 2002)</td><td>1996 (p≈1.2e-05)</td><td>+0.478 / -0.352</td></tr><tr><td>lcl, west</td><td>+0.32 [-0.04, +0.69]</td><td>0.0838</td><td>0.0838</td><td>no</td><td>+0.28</td><td>0.28 (max 2005)</td><td>2005 (p≈1.2e-01)</td><td>-0.492 / -0.534</td></tr><tr><td>lcl, east</td><td>+1.61 [+0.88, +2.35]</td><td>0.0002</td><td>0.0004</td><td>yes</td><td>+1.41</td><td>0.12 (max 2004)</td><td>2004 (p≈5.5e-05)</td><td>+0.243 / -0.000</td></tr></table>
+<figure><img src="fig_c1.png" alt="NARR proxy minus ERA5 difference series for CAPE and LCL, west and east"><figcaption>Figure 2. D(t) = z(NARR proxy) − z(ERA5) for box-mean CAPE and LCL factor sums, 1980–2017. Black lines are the epoch means; the dotted line is the January 2003 R-CDAS switch.</figcaption></figure>
+<figure><img src="fig_c1_series.png" alt="Standardised proxy and ERA5 box means east of 95W"><figcaption>Figure 3. Standardised east-of-95°W box means for the NARR proxy and ERA5. In the east the proxy CAPE trends up while ERA5 CAPE trends down (Sen slopes +0.478 against −0.352 per year, Hamed–Rao p = 0.008 and 0.028).</figcaption></figure>
+<p><b>Condition A (a step exists): pass</b> for cape-west, cape-east and lcl-east.</p>
+<p><b>Condition B1 (the sign disappears in both epochs): fail.</b></p>
+<ul>
+<li>Proxy STP 1980–2002: west +0.182, east +0.241, so there is no dipole.</li>
+<li>Proxy STP 2003–2017: west -0.400, east +0.457, so the dipole is present.</li>
+</ul>
+<p><b>Condition B2 (half of the contrast explained): fail.</b></p>
+<ul>
+<li>Step-adjusted CAPE: east-minus-west contrast falls from +0.749 to -0.091 (a 112% reduction).</li>
+<li>Step-adjusted LCL: the contrast falls from +0.674 to +0.338, a 49.9% reduction against the 50% rule.</li>
+</ul>
+<p><b>Pre-registered outcome: PARTIAL.</b> A NARR-proxy/ERA5 step exists, but by the frozen rules it does not account for the 95°W pattern.</p>
+<p>Descriptive points, not reframing:</p>
+<ul>
+<li>The proxy STP dipole exists only in the post-2003 epoch.</li>
+<li>Removing the CAPE step alone erases the CAPE contrast.</li>
+<li>The break is not pinned to 2003. Pettitt puts the cape-east break at 1996 and the lcl-east break at 2004, and 12–32% of placebo years give an equal or larger |Δ|.</li>
+<li>The 1994 LCL outlier in both boxes needs a check.</li>
+</ul>
+
+<h2 id="s7">7. C4: which ERA5 factor erases the pattern?</h2>
+<p>The annual index P = Π of mean-normalised factor sums reproduces the proxy sign: west -0.0040, east +0.0076. Its slope map, however, correlates with the proxy STP slope map at only r = 0.498, which fails the r ≥ 0.6 gate, so <b>C4 is UNAVAILABLE</b> and no swap is interpreted. The four-slot Theil-Sen table for 1980–2017 is descriptive only:</p>
+<table><tr><th>Factor</th><th>Proxy west / east slope</th><th>Proxy west&lt;0&lt;east</th><th>ERA5 west / east slope</th><th>ERA5 west&lt;0&lt;east</th></tr><tr><td>cape</td><td>-0.286 / +0.462</td><td>yes</td><td>-0.079 / -0.257</td><td>no</td></tr><tr><td>lcl</td><td>-0.444 / +0.230</td><td>yes</td><td>-0.498 / -0.026</td><td>no</td></tr><tr><td>srh</td><td>+1.552 / +1.172</td><td>no</td><td>+0.130 / +0.093 (invalid)</td><td>no</td></tr><tr><td>bwd</td><td>+0.370 / +0.145</td><td>no</td><td>+0.299 / +0.075</td><td>no</td></tr></table>
+<p class="small">ERA5 srh is marked invalid because of the SRH sign defect in Section 3.</p>
+
+<h2 id="s8">8. Caveats</h2>
+<ul>
+<li>C2 has 8 out-of-sample years, and 2024 was a record year. Whether the 2025 data are final is not verified; the result without 2024 and the 2018–2024 result agree that it is NULL. The claim_bans ruling is still pending, so C2 is worded as a report-database statement.</li>
+<li>In C1, the proxy uses 0–3 km hlcy and 10 m–500 hPa shear, and ERA5 CAPE is a most-unstable-style CAPE, so only standardised anomalies are compared. ERA5 has its own input changes. Without a third reference (IGRA radiosondes or MERRA-2), the analysis cannot say which side moved. Downloading one was out of scope for this sprint.</li>
+<li>The SRH sign defect invalidates the earlier ERA5-true and NARR-true product conclusions, but not the proxy or the CAPE and LCL factor tests used here.</li>
+<li>The Hamed–Rao, Pettitt, SNHT and BH routines were written for this sprint rather than taken from a library. Pettitt p is the standard approximation, and SNHT p assumes independent normal data.</li>
+<li>Stage B stays incomplete and Stage C stays closed. Nothing here is a greenhouse-attribution claim.</li>
+</ul>
+
+<h2 id="s9">9. Files</h2>
+<p>Scripts are in <code>scripts/research/sprint1/</code>: 00_inventory, 00_srh_sign_check, s1lib, 01_c2_reports, 02_c1_break, 03_c4_swap, 04_baselines, 05_figures and run_all. Outputs are in <code>logs/research/sprint1/</code>: preregistration.md and .sha256, baselines.json, c2_results.json, c2_arrays.npz, c1_results.json, c4_results.json and this report. <code>logs/stage_b/term_split.json</code> was not written.</p>
+<p class="copy">© 2026 Martial Systems LLC</p>
+</body></html>

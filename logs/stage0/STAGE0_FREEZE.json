@@ -1,0 +1,135 @@
+{
+  "schema": "alleyforge.stage0_freeze",
+  "frozen": true,
+  "frozen_on": "2026-08-16",
+  "written_at_utc": "2026-08-17T03:10:29Z",
+  "window": {
+    "year_start": 1979,
+    "year_end": 2017
+  },
+  "hard_gate": {
+    "west_mean_slope": -0.1541394246078601,
+    "east_mean_slope": 0.43205251128597166,
+    "sign_pattern": true,
+    "rule": "STP west-of-95W mean slope < 0 and east > 0"
+  },
+  "method": {
+    "formula": "STP=(SBCAPE/1500)*((2000-SBLCL)/1000)*(SRH/150)*(BWD/20)",
+    "cin_mask": "abs(CIN) >= 50 J kg-1",
+    "day_window": "12-12 UTC diurnal max, annual sum",
+    "grid": "1 deg after native Lambert bin-average, 1 deg Gaussian",
+    "srh": "NARR hlcy 0-3 km (proxy for SRH01)",
+    "bwd": "10 m to 500 hPa (proxy for BWD06)",
+    "narr_status": "documented proxy; not the Gensini AGL field"
+  },
+  "outbreak_gpd": {
+    "full": {
+      "threshold": 15.0,
+      "n_exceed": 631,
+      "xi": 0.11154130414912458,
+      "sigma": 12.219260308042843,
+      "mean_excess": 13.767036450079239
+    },
+    "early": {
+      "threshold": 13.0,
+      "n_exceed": 307,
+      "xi": 0.024039439606867854,
+      "sigma": 10.131163647888041,
+      "mean_excess": 10.381107491856678
+    },
+    "late": {
+      "threshold": 16.59999999999991,
+      "n_exceed": 350,
+      "xi": 0.13330421903522738,
+      "sigma": 13.616659427633502,
+      "mean_excess": 15.711428571428662
+    },
+    "early_years": [
+      1979,
+      1997
+    ],
+    "late_years": [
+      1998,
+      2017
+    ],
+    "quantile": 0.9
+  },
+  "reports": {
+    "n_tornadoes": 43199,
+    "n_ef1_plus": 19049,
+    "all_west_mean_slope": 0.004103868879847718,
+    "all_east_mean_slope": 0.025513811534502853,
+    "ef1_sign_pattern": true
+  },
+  "claim_bans": [
+    "no tornado counts from CMIP6 or Stage A",
+    "no operational 2050 tornado map",
+    "reports, environments, and climate-model response stay separate",
+    "no attribution of the eastward slope to greenhouse forcing"
+  ],
+  "frozen_list": [
+    "window 1979-2017",
+    "STP 95W hard-gate result",
+    "formula + CIN mask + 12-12 UTC diurnal max + 1 deg grid",
+    "three Theil-Sen maps",
+    "stp_report.json and stage0_report.json",
+    "39 annual STP cubes and stp_slopes.npz",
+    "SPC 1979-2017 extract and source CSV hash",
+    "outbreak GPD numbers in the report JSON",
+    "claim bans"
+  ],
+  "left_open": [
+    "new or improved environment climatology (ERA5 0-1 km SRH, 0-6 km shear) for Stage B",
+    "years after 2017",
+    "Stage A synthetic generator and model"
+  ],
+  "artifacts": {
+    "stp_report.json": {
+      "sha256": "ca377425fd4e5d285520e51aa7c1cf7e933925ce517315a9b70d807c25ce6da8",
+      "bytes": 688
+    },
+    "stage0_report.json": {
+      "sha256": "cbafac864c6636106209a699d6b8d9a406833859468bce1bd62a9c04457e3be1",
+      "bytes": 2165
+    },
+    "stp_slopes.npz": {
+      "sha256": "029b149140599cd6890c9d54fff777c457d2a612b28c5cc23180b5db7ed71091",
+      "bytes": 198986
+    },
+    "report_slopes_all.npz": {
+      "sha256": "eec6891e1e10a6a5f59b4c51d3b09b9e3a3a419e56e9af1008812498726bebfa",
+      "bytes": 11542
+    },
+    "report_slopes_ef1_plus.npz": {
+      "sha256": "8e3c77601a82484c7e2e5d87390d0258215c2c8b638116b3981233aa89d28691",
+      "bytes": 11542
+    },
+    "theil_sen_stp.png": {
+      "sha256": "f127984fe2c01faeeec1e7bf0956b2e97b2234c187c3c6028328b4906ef4ab20",
+      "bytes": 51716
+    },
+    "theil_sen_reports_all.png": {
+      "sha256": "a381ff4253c6281df5439ab07150d2ddf52cd7a4d7023697195762846cb303e8",
+      "bytes": 51614
+    },
+    "theil_sen_reports_ef1.png": {
+      "sha256": "52b6c610956e338bf4703e7151cd00a39fef90984efbd6ad1af86fb57a4d736c",
+      "bytes": 48129
+    },
+    "spc_source_csv": {
+      "path": "data/raw/1950-2025_actual_tornadoes.csv",
+      "sha256": "2b2679ead1920ab96eaa390baeb41aeeaeef49d067f613dfcc5e233403b82d76",
+      "bytes": 9023445
+    },
+    "spc_1979_2017.csv": {
+      "sha256": "edb7a5050b25ed833c07d70f32da8103e45274abd9decae2ceff6ce8183ead3d",
+      "bytes": 1194471,
+      "n_rows": 43199
+    },
+    "stp_annual": {
+      "n": 39,
+      "sha256": "9207d6879c235cac648157bd0ff12bba63a5d9f0d31475066dba80c7e854803b",
+      "bytes": 234356
+    }
+  }
+}

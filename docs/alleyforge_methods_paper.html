@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Is the 95°W tornado-environment dipole a reanalysis artifact? Pre-registered tests with reports, ERA5 and radiosondes (AlleyForge methods paper)</title>
+<style>
+@page { size: Letter; margin: 0.9in 0.95in 0.85in 0.95in;
+  @bottom-left { content: "Copyright (c) 2026 Martial Systems LLC. Released under the MIT License."; font-family: "Times New Roman", "Liberation Serif", serif; font-size: 8pt; color:#444; }
+  @bottom-right { content: "page " counter(page); font-family: "Times New Roman", "Liberation Serif", serif; font-size: 8pt; color:#444; } }
+body { font-family: "Times New Roman", "Liberation Serif", "DejaVu Serif", serif; font-size: 10.6pt; line-height: 1.38; color:#111; }
+h1 { font-size: 18pt; margin: 0 0 4px 0; line-height:1.2; }
+.sub { font-style: italic; font-size: 11pt; margin: 2px 0 8px 0; color:#333; }
+.meta { font-size: 8.4pt; color:#444; margin: 0 0 4px 0; }
+.status { font-size: 8.6pt; color:#7a1a1a; font-weight: bold; margin: 2px 0 12px 0;}
+h2 { font-size: 13.2pt; margin: 18px 0 6px 0; break-after: avoid; }
+h3 { font-size: 11.2pt; margin: 12px 0 4px 0; break-after: avoid; }
+p { margin: 5px 0 7px 0; text-align: justify; hyphens: auto; }
+.abstract { margin: 8px 0 10px 0; }
+.abstract p { margin: 4px 0; }
+.kw { font-size: 9.4pt; color:#333; }
+table { border-collapse: collapse; width: 100%; font-size: 8.7pt; margin: 6px 0 2px 0; break-inside: avoid; }
+th { background: #e6e9ee; text-align: left; font-weight: bold; padding: 3px 5px; border-top: 1px solid #888; border-bottom: 1px solid #888; vertical-align: bottom;}
+td { padding: 2.5px 5px; border-bottom: 1px solid #d4d4d4; vertical-align: top; }
+caption { caption-side: top; text-align: left; font-weight: bold; font-size: 10.4pt; padding-bottom: 3px; }
+.tnote { font-style: italic; font-size: 8.6pt; color:#333; margin: 3px 0 10px 0; text-align: justify;}
+figure { margin: 8px 0 10px 0; break-inside: avoid; }
+figure img { width: 100%; }
+figure.narrow img { width: 72%; display:block; margin: 0 auto; }
+figcaption { font-style: italic; font-size: 8.8pt; color:#333; margin-top: 3px; text-align: justify;}
+code { font-family: "DejaVu Sans Mono", monospace; font-size: 8.4pt; }
+.eq { text-align: center; margin: 6px 0; font-style: italic; }
+ol.refs { font-size: 9pt; padding-left: 18px; }
+ol.refs li { margin-bottom: 3px; }
+ul { margin: 4px 0 6px 0; padding-left: 20px; } li { margin-bottom: 2px; }
+.pb { break-before: page; }
+.box { border-left: 3px solid #1f4e8c; padding: 2px 10px; background:#f6f8fb; margin: 8px 0; }
+</style></head><body>
+
+<h1>Is the 95°W tornado-environment dipole a reanalysis artifact? Pre-registered tests with reports, ERA5 and radiosondes</h1>
+<p class="sub">AlleyForge research programme, sprints 1 and 2. Methods, results and claim discipline. NARR, ERA5, IGRA2 and SPC reports, 1979–2025.</p>
+<p class="meta">Samuel Wagner · Martial Systems LLC · repository github.com/martialsystems/alleyforge. Commit hashes cited below refer to the private development repository.</p>
+<p class="meta">Revisions: 2026-11-10: first version, written from committed results only. 2026-11-10 (late): ERA5 surface half stopped by the author, not run (deviation 24); file-rewrite cause identified. Results at git f40b3db (sprint 2), 8260d22 (sprint 1 fixes), e7f0cdf (sprint 1). Pre-registrations: sprint 1 f0df18db…3635 (commit 9e020e5), C2 follow-up 17b0e2ea…0972 (b9b1132), sprint 2 e0fead6d…2194 (1eada53).</p>
+<p class="status">Status: draft for author review. Final for sprint 2: the ERA5 half was stopped and not run; every sprint 2 number below is from the NARR half.</p>
+
+<h2>Abstract</h2>
+<div class="abstract">
+<p>Gensini and Brooks (2018) reported that, over 1979–2017, accumulated significant tornado parameter (STP) from the North American Regional Reanalysis (NARR) trended down west of 95°W and up east of it. We ask whether that dipole is a property of the atmosphere or of NARR. In a frozen Stage 0 we reproduced the dipole with a documented NARR proxy (mean Theil–Sen slope west −0.154, east +0.432 per year). We then ran two pre-registered sprints whose rules, hashes and commits were fixed before any test statistic was computed.</p>
+<p><b>Sprint 1</b> asked three questions. C2: the 1979–2017 report-trend map has no out-of-sample skill over climatology for 2018–2025 in both halves (NULL; west skill score −0.218, 95% CI [−0.335, −0.038]). C1: NARR-proxy minus ERA5 has a large step at the 2003 R-CDAS switch for CAPE and LCL east (+1.48 and +1.61 SD, BH q = 0.0004). However, the proxy dipole does not vanish in both epochs, and removing the step erases only 49.9% of the LCL contrast against a 50% threshold, so the outcome is PARTIAL. C4, the ingredient swap, was UNAVAILABLE because its validation gate failed (r = 0.498 &lt; 0.6). Sprint 1 also found and fixed a sign error in the repository's storm-relative helicity (SRH) routine, which invalidates the stored ERA5 and NARR true-layer STP products.</p>
+<p><b>Sprint 2</b> used 258,686 00 UTC IGRA2 radiosondes at 13 western and 7 eastern stations as an independent reference. By the frozen three-part rule, no variable on either side supports "NARR artifact" (NULL). The decision is settled from the NARR half alone. The closest case, NARR minus observed SBCAPE in the west (−2.75 J kg⁻¹ per year, Hamed–Rao p = 0.013), has the dipole sign. BIC nevertheless prefers a constant once station relocations enter as known breaks. LCL east trends significantly in the opposite direction. The secondary SRH comparison shows NARR SRH falling relative to soundings on both sides; in the east the fall fits best as a step at the radiosonde-system changeover. We discuss threats to validity, including observing-system changes in the reference itself.</p>
+<p class="kw"><b>Keywords:</b> significant tornado parameter; NARR; ERA5; IGRA2; reanalysis inhomogeneity; pre-registration; Mann–Kendall; change-point detection; false discovery rate.</p>
+</div>
+
+<h2>1. Introduction</h2>
+<p>Trends in United States tornado activity are hard to read from reports alone. The report database records changes in population, detection and rating practice as well as changes in tornadoes. A common response is to study the large-scale environment instead, using reanalysis estimates of convective available potential energy (CAPE), lifting condensation level (LCL), storm-relative helicity (SRH) and bulk shear, combined into composite indices such as STP (Thompson et al. 2003). Gensini and Brooks (2018) found that over 1979–2017 tornado reports and NARR environments both declined over parts of the Great Plains and increased over the Midwest and Southeast. In map form, the Theil–Sen slope of accumulated STP is negative west of roughly 95°W and positive east of it. Graber, Trapp and Wang (2024) describe a related regional and seasonal pattern in tornado days and outbreak days, with indications that both trends relaxed over the most recent decade. Neither paper tests the 95°W split as a reanalysis artifact.</p>
+<p>Environment trends are only as homogeneous as the reanalysis that produces them. NARR (Mesinger et al. 2006) changed its data stream in 2003, when production moved to the Regional Climate Data Assimilation System (R-CDAS). Gensini, Mote and Brooks (2014) compared NARR severe-weather environments with collocated radiosondes and found biases, notably in CAPE and the near-surface fields. Taszarek et al. (2021) did the same for ERA5 (Hersbach et al. 2020) and MERRA-2 against rawinsondes over Europe and North America. Neither study asks whether reanalysis-minus-sounding differences drift in time with the sign that would manufacture the 95°W dipole. A limited search on 9 November 2026 found no prior test of that question.</p>
+<p>This paper reports that test. The programme (internally "AlleyForge") keeps three objects separate: SPC tornado reports, large-scale environments and climate-model responses. It never multiplies them into a tornado forecast. Each analysis was pre-registered with decision rules fixed before data were opened, and the rules are applied as written. Section 2 describes the data. Section 3 gives the methods in full, including a code defect found and corrected along the way. Sections 4 and 5 report sprints 1 and 2. Sections 6 and 7 cover deviations, threats to validity and reproducibility. Section 8 discusses the result and the remaining work.</p>
+
+<h2>2. Data</h2>
+<h3>2.1 Domain and grid</h3>
+<p>The analysis domain is 28–48°N, 110–80°W on a 1° grid (20 × 30 cells). West is longitude &lt; −95°, east is ≥ −95°. Where maps are smoothed, the repository's Gaussian kernel with σ = 1° is used.</p>
+<h3>2.2 SPC tornado reports</h3>
+<p>The Storm Prediction Center (SPC) actual-tornado file for 1950–2025 provides track start points. Annual counts per 1° cell are formed for EF1+ (primary) and for all ratings, then smoothed. Tornado days per cell (a day counted once per cell) are a sensitivity. Every statement about reports is a statement about the report database, not about tornado occurrence.</p>
+<h3>2.3 NARR</h3>
+<p>Stage 0 uses NOAA PSL NARR 3-hourly fields through OPeNDAP. It takes surface CAPE and CIN, a Bolton surface-based LCL from 2 m temperature and dewpoint, NARR <code>hlcy</code> (0–3 km SRH) and the 10 m to 500 hPa bulk wind as a 0–6 km shear proxy. CIN is zeroed when its magnitude is at least 50 J kg⁻¹. Daily 12–12 UTC maxima are summed per year. This "proxy" is not the Gensini–Brooks fixed-layer field; it is documented as a proxy, and the Stage 0 packet is frozen. For sprint 2, NARR is extracted at the grid point nearest each radiosonde station at 00 UTC: stored surface CAPE, <code>air.2m</code>, <code>dpt.2m</code>, 10 m winds, and pressure-level <code>uwnd</code>, <code>vwnd</code> and <code>hgt</code> from 1000 to 350 hPa (1,368 month-variable pieces).</p>
+<h3>2.4 ERA5</h3>
+<p>ERA5 single-level and pressure-level fields come from the Copernicus Climate Data Store (CDS). In sprint 1, ERA5 factor grids for 1980–2017 come from an earlier server ingest (Stage B). In sprint 2, ERA5 00 UTC values are extracted at the 0.25° grid point nearest each station, over the station bounding box padded by 0.5°. The fields are 2 m temperature and dewpoint, CAPE, 10 m wind, surface pressure and surface geopotential. Pressure-level ERA5 was dropped by deviation 23. The single-level download was stopped by the author on 10 November 2026 after 1980–1982 had been extracted, because the CDS queue took about 2.4–4.6 hours per year (deviation 24). The ERA5 half of sprint 2 was therefore not run.</p>
+<h3>2.5 IGRA2 radiosondes and station selection</h3>
+<p>The Integrated Global Radiosonde Archive version 2 (IGRA2; Durre et al. 2018) provides period-of-record sounding files: 31 candidate stations, 2,705,236,846 bytes. Records are parsed from the fixed-width format. Pressure is in Pa, temperature in tenths of °C, and moisture is given as dewpoint depression or, in US records before about 1993, relative humidity only. Only soundings with nominal hour 00 UTC are used. The pre-registered station rule keeps a station if its 00 UTC sounding reaches 500 hPa on at least 80% of days in at least 34 of the 38 years 1980–2017, with at most 15 per side. Thirteen western and seven eastern stations qualify (Figure 1). East is below the target of 10 but above the floor of 6, so the test runs as the pre-registration provides. Every selected station has 36 qualifying years, because 1991 and 1992 are missing from all US records in the archive. In total 258,686 soundings are matched, of which 219,641 are valid for CAPE and LCL and 214,434 for SRH.</p>
+<figure class="narrow"><img src="alleyforge_methods_paper_files/fig_stations.png" alt="Map of IGRA2 candidate and selected stations either side of 95 degrees west"><figcaption>Figure 1. IGRA2 candidate stations (open) and the 20 selected by the pre-registered rule (filled); blue west of 95°W, red east. The dashed line is 95°W.</figcaption></figure>
+
+<h2>3. Methods</h2>
+<h3>3.1 Convective parameters</h3>
+<p><b>STP factors.</b> The STP factor forms follow sprint 1: CAPE/1500 and an LCL term (2000 − LCL)/1000 clipped to [0, 1], together with SRH and shear terms in the Thompson et al. (2003) form. Sprint 1 compares the CAPE and LCL factor sums, because the SRH factor is affected by the defect described below.</p>
+<p><b>Sounding parameters (sprint 2).</b> All observed parameters are computed with MetPy 1.7.1 (May et al. 2022):</p>
+<ul>
+<li>Surface-based CAPE: <code>surface_based_cape_cin</code> on levels at or below the surface pressure up to 100 hPa.</li>
+<li>LCL: MetPy <code>lcl</code> from the surface temperature and dewpoint, then the hypsometric height above the surface.</li>
+<li>SRH over 0–1 km: <code>storm_relative_helicity</code> with the Bunkers right-mover storm motion (Bunkers et al. 2000) from <code>bunkers_storm_motion</code>.</li>
+</ul>
+<p>Where only RH is reported, dewpoint comes from <code>dewpoint_from_relative_humidity</code>. A sounding with fewer than 6 levels below 3 km, or with no surface pressure, is dropped for that parameter, and the matched reanalysis time is dropped with it. NARR CAPE is the stored surface-based field. NARR LCL uses the same LCL code with NARR 2 m T and Td and the observed surface pressure, so only temperature and humidity differ. NARR SRH uses the 10 m wind at 10 m plus the pressure levels more than 10 m above the NARR surface height.</p>
+<p><b>The SRH sign defect.</b> Sprint 1's first check found that the repository routine <code>stage_b.layers.srh_layer</code> returned −160 m² s⁻² for a textbook veering hodograph, where the standard (Davies-Jones, MetPy) convention gives +160. The code summed the cross product <i>r<sub>i</sub></i> × <i>r</i><sub><i>i</i>+1</sub>. That is the negative of</p>
+<p class="eq">SRH = Σ<sub>i</sub> [(u<sub>i+1</sub> − c<sub>x</sub>)(v<sub>i</sub> − c<sub>y</sub>) − (u<sub>i</sub> − c<sub>x</sub>)(v<sub>i+1</sub> − c<sub>y</sub>)].</p>
+<p>Because <code>stp_factor_fields</code> floors SRH at zero, supercell-favourable veering profiles contributed nothing to the true-layer STP. The fix (commit 750912a) reverses the cross product. <code>tests/test_srh_sign.py</code> checks three things: a veering profile gives +160.0 m² s⁻², a backing profile gives a negative value, and the routine matches MetPy to within 1 m² s⁻². The raw winds behind the stored ERA5-true and NARR-true STP products had been deleted after reduction, so those products could not be rebuilt and are marked invalid. The proxy products and the CAPE and LCL factors do not use the routine. Sprint 2 computes SRH only with MetPy, and the sign tests pass (5 tests).</p>
+
+<h3>3.2 Trend tests</h3>
+<p><b>Mann–Kendall with Hamed–Rao correction.</b> The Mann–Kendall statistic S (Mann 1945) is tested with the Hamed and Rao (1998) variance correction for serial correlation. The correction uses the lags at which the autocorrelation of the ranks of the Sen-detrended series is significant at 5%. If the correction factor is zero or negative, the uncorrected variance is used, the case is flagged, and the trend-free pre-whitening (TFPW; Yue et al. 2002) p value is reported beside it. Sprint 1's first implementation clamped a negative factor to 10⁻⁹, which produced z = 85,873 for one series. The fallback and a test were added in commit 750912a; only that one value changed (z = +2.72, p = 0.0066, TFPW p = 0.016).</p>
+<p><b>Theil–Sen.</b> Slopes are the Sen (1968) median of pairwise slopes, with 95% intervals from <code>scipy.stats.theilslopes</code>.</p>
+
+<h3>3.3 Change points and steps</h3>
+<p><b>Pettitt test.</b> The Pettitt (1979) rank statistic locates a single change point, with the standard approximate p. <b>SNHT.</b> In sprint 1, the location of the maximum of the standard normal homogeneity test (Alexandersson 1986) is reported as a secondary diagnostic; its p assumes independent normal data. <b>Step at 2003.</b> The step statistic is Δ = mean(2003–2017) − mean(before 2003). Its p comes from a circular moving-block bootstrap of residuals around the two epoch means (Künsch 1989): block 4 in sprint 1 and block 5 in sprint 2, 10,000 resamples, seed 20261109. The two-sided p is (1 + #{|Δ*| ≥ |Δ|}) / 10,001. Sprint 1 also reports placebo break years 1986–2011.</p>
+
+<h3>3.4 Step versus trend by BIC</h3>
+<p>Ordinary least-squares models are compared by</p>
+<p class="eq">BIC = n ln(RSS/n) + k ln(n)</p>
+<p>(Schwarz 1978). The candidates are constant, step at 2003, linear trend, and step plus trend. In sprint 2, each candidate also appears with a radiosonde-system dummy, and a regional station-move covariate enters every model. A model counts as preferred only if its BIC is at least 2 below every simpler model's. In sprint 1, the BIC table was added after an audit and is labelled post hoc.</p>
+
+<h3>3.5 Multiple testing</h3>
+<p>Within each pre-registered family, p values are adjusted with the Benjamini and Hochberg (1995) procedure at a false discovery rate of 0.10, following the advice of Wilks (2016) for field significance. Sprint 1's C1 family has 4 tests. Sprint 2's primary family has 8 tests: CAPE and LCL, west and east, NARR and ERA5.</p>
+
+<h3>3.6 Out-of-sample skill (sprint 1, C2)</h3>
+<p>Per cell, a trend forecast F<sub>trend</sub>(t) = a + b·t is fitted on 1979–2017 smoothed counts with the Theil–Sen slope b, floored at 0. A climatology forecast F<sub>clim</sub> is the 1979–2017 mean. For each half H, the mean squared error over cells in H and years 2018–2025 gives</p>
+<p class="eq">SS<sub>H</sub> = 1 − MSE<sub>trend</sub> / MSE<sub>clim</sub>.</p>
+<p>Uncertainty comes from a circular block bootstrap over the 8 scored years (block 3, 10,000 resamples). The pre-registered intercept was SciPy's a = median(y) − b·median(t). An audit found that this anchors the trend on the median while climatology is the mean, which handicaps the trend under MSE for right-skewed counts. A post-hoc follow-up, with its own rule committed before it ran, uses a = mean(y) − b·mean(t).</p>
+
+<h3>3.7 Pre-registration and hash commitments</h3>
+<p>Each pre-registration was written before the relevant statistics were computed and committed to git. Its sha256 was recorded in the commit message and in a sidecar file, and an OpenTimestamps proof (<code>.ots</code>) was requested, anchoring the hash to the Bitcoin blockchain once confirmed. The git commit time is the authoritative record. For the sprint 1 file, the OpenTimestamps request dates from after the results, so it adds nothing beyond the commit. For the sprint 2 file, the request was made before any data were downloaded. Deviations are recorded in a dated file, and items written after results are labelled. Disclosure: the pre-registrations, deviations and reports were written by the same automated analysis process that ran the tests, with review and approval by the author. They are not independent pre-registrations.</p>
+
+<h3>3.8 Sprint 2 matching, series and decision rule</h3>
+<p>For each station and parameter, the annual mean of reanalysis minus observation is taken over matched 00 UTC pairs. A station-year with fewer than 120 pairs is missing. Each station's anomalies are taken against its own mean, and the regional series is the mean across stations on a side. Station moves recorded in IGRA2 metadata enter as known breaks. Four western stations have recorded moves in 1994–1997 (Dodge City, Rapid City, Valley NE, Santa Teresa); no eastern station has one in 1980–2017. The radiosonde replacement system (RRS) switch date is station-specific only for Denver (2008.75); the other 19 stations use the shared 2007 dummy, flagged, as the pre-registration provides.</p>
+<p>"NARR artifact supported" holds for a variable on one side only if three conditions all hold:</p>
+<ol>
+<li>The NARR trend has BH q ≤ 0.10 with the sign that pushes NARR's STP factor toward the dipole (up in the east, down in the west; for LCL, the factor falls as LCL rises).</li>
+<li>The ERA5 trend for the same case has q &gt; 0.10.</li>
+<li>The NARR BIC-preferred model is neither constant nor constant plus the radiosonde dummy.</li>
+</ol>
+<p>The outcome is POSITIVE if supported on both sides, PARTIAL if on one side and NULL if on neither. A significant ERA5 trend with a flat NARR series is reported as REVERSED. Because q ≥ p, a NARR p above 0.10 or the wrong sign fails condition 1 whatever ERA5 shows.</p>
+
+<h2>4. Results: Stage 0 and sprint 1</h2>
+<h3>4.1 Stage 0 and baselines</h3>
+<p>The proxy STP dipole passed the frozen Stage 0 gate on 16 August 2026: mean Theil–Sen slope west −0.154, east +0.432 per year, 1979–2017. Before any sprint 1 result was trusted, all eight logged baselines were recomputed and matched (Appendix Table A1). The C2 report slope maps reproduced the stored maps to 9 × 10⁻¹⁶.</p>
+<h3>4.2 C2: report trends out of sample (NULL)</h3>
+<p>The trend forecast does not beat climatology in both halves (Table 1, Figure 2). West of 95°W reports returned to their 1979–2017 mean instead of continuing down. East of 95°W they rose above even the extended trend. The post-hoc mean-anchored forecast moves both halves up. The east then passes on its own (SS +0.207 [+0.111, +0.284]) but the west does not (−0.118 [−0.201, +0.001]), so the follow-up is also NULL. The pre-registered NULL stands.</p>
+<table><caption>Table 1. C2 skill scores, EF1+, scored 2018–2025</caption>
+<tr><th>Forecast</th><th>SS west [95% CI]</th><th>SS east [95% CI]</th><th>Decision</th></tr>
+<tr><td>Pre-registered (median-anchored)</td><td>−0.218 [−0.335, −0.038]</td><td>+0.077 [−0.001, +0.134]</td><td>NULL</td></tr>
+<tr><td>Post-hoc (mean-anchored)</td><td>−0.118 [−0.201, +0.001]</td><td>+0.207 [+0.111, +0.284]</td><td>NULL</td></tr>
+<tr><td>Pre-registered, 2018–2024</td><td>−0.193 [−0.316, +0.021]</td><td>+0.028 [−0.008, +0.063]</td><td>sensitivity</td></tr>
+<tr><td>Pre-registered, without 2024</td><td>−0.165 [−0.321, +0.021]</td><td>+0.090 [−0.008, +0.168]</td><td>sensitivity</td></tr></table>
+<p class="tnote">The rule needs SS &gt; 0 with a lower bound &gt; 0 in both halves. Secondary results, not gates: the out-of-sample anomaly sign holds (west −0.029 &lt; 0 &lt; east +0.527 reports per cell); all-ratings east SS is +0.280 [+0.192, +0.368]; 0 of 600 cells pass the cell-map FDR.</p>
+<figure><img src="alleyforge_methods_paper_files/fig_sprint1_c2_skill.png" alt="C2 skill scores west and east with bootstrap intervals"><figcaption>Figure 2. C2 MSE skill score against climatology, EF1+, 2018–2025, with 95% circular block-bootstrap intervals, for the pre-registered and post-hoc forecasts.</figcaption></figure>
+
+<h3>4.3 C1: a NARR–ERA5 step at 2003 (PARTIAL)</h3>
+<p>The series are box means of the annual CAPE and LCL factor grids, 1980–2017. Each source is z-scored and D = z(proxy) − z(ERA5). Condition A (a step exists) passes for CAPE west, CAPE east and LCL east (Table 2, Figure 3). Condition B fails on both parts. B1: the proxy STP dipole is absent in 1980–2002 (west +0.182, east +0.241) but present in 2003–2017 (west −0.400, east +0.457). B2: removing the step erases 112% of the CAPE east-minus-west contrast but only 49.9% of the LCL contrast, against the 50% rule. The break is also not unique to 2003. Placebo years score as high in 12–32% of cases, and Pettitt places the CAPE east break at 1996. The post-hoc BIC prefers a ramp or step-plus-trend for CAPE, within 0.9 of each other, and a step for LCL east only (Appendix Table A2).</p>
+<table><caption>Table 2. C1: step in D = z(NARR proxy) − z(ERA5) at 2003</caption>
+<tr><th>Series</th><th>Δ 2003 (SD) [95% CI]</th><th>p</th><th>BH q</th><th>Passes A</th><th>Placebo share ≥ |Δ|</th><th>Pettitt break</th></tr>
+<tr><td>CAPE west</td><td>−0.56 [−1.12, −0.06]</td><td>0.0347</td><td>0.0463</td><td>yes</td><td>0.32</td><td>2009</td></tr>
+<tr><td>CAPE east</td><td>+1.48 [+0.89, +1.98]</td><td>0.0001</td><td>0.0004</td><td>yes</td><td>0.24</td><td>1996</td></tr>
+<tr><td>LCL west</td><td>+0.32 [−0.04, +0.69]</td><td>0.0838</td><td>0.0838</td><td>no</td><td>0.28</td><td>2005</td></tr>
+<tr><td>LCL east</td><td>+1.61 [+0.88, +2.35]</td><td>0.0002</td><td>0.0004</td><td>yes</td><td>0.12</td><td>2004</td></tr></table>
+<p class="tnote">Block bootstrap of residuals (block 4, 10,000 resamples); BH over the 4 tests. Outcome PARTIAL: a NARR/ERA5 step exists but, by the frozen rules, does not account for the 95°W pattern.</p>
+<figure><img src="alleyforge_methods_paper_files/fig_c1_series.png" alt="C1 difference series of standardized NARR proxy minus ERA5 for CAPE and LCL"><figcaption>Figure 3. D(t) = z(NARR proxy) − z(ERA5) for box-mean CAPE and LCL factor sums, 1980–2017. Black lines are epoch means; the dotted line marks the January 2003 R-CDAS switch.</figcaption></figure>
+
+<h3>4.4 C4: ingredient swap (UNAVAILABLE)</h3>
+<p>The annual index P (the product of mean-normalised CAPE, LCL, SRH and shear factor sums) reproduces the proxy sign (west −0.0040, east +0.0076). Its slope map, however, correlates with the proxy STP slope map at r = 0.498, below the pre-registered gate of 0.6. No swap is interpreted. The ERA5 SRH swap would in any case be invalid because of the SRH defect.</p>
+
+<h3>4.5 The 1994 NARR LCL anomaly</h3>
+<p>Only the proxy LCL factor is anomalous in 1994: east 608.8 (z = −6.53) and west 455.0 (z = −2.41). In 51.7% of cells, 1994 is the record low. ERA5 LCL is normal that year, and CAPE, SRH and shear from the same monthly fetches are normal, so missing hours are ruled out. The anomaly lies in the NARR 2 m temperature and dewpoint input, either in NARR itself or in how it was read over OPeNDAP. It was not patched. Dropping 1994 moves the LCL east step from +1.61 to +1.65 SD.</p>
+
+<h2>5. Results: sprint 2 radiosonde test (NULL)</h2>
+<h3>5.1 Primary family, NARR half</h3>
+<p>Table 3 and Figure 4 give the four NARR series. Only two have a significant trend. CAPE west falls by −2.75 J kg⁻¹ per year (95% CI [−4.36, −1.23]; Hamed–Rao p = 0.013; Pettitt break 1997, p = 0.0001), which is the sign that would create the western half of the dipole. With the station-move covariate in every model, however, BIC prefers the constant model (271.5, against 274.5 for the linear trend), so condition 3 fails. LCL east rises by +3.17 m per year ([+1.48, +4.49]; p = 0.003; break 1994). That lowers NARR's LCL factor in the east, against the dipole, so condition 1 fails on sign. CAPE east (p = 0.93) and LCL west (p = 0.35) are flat. Every case fails a condition that uses only NARR, so no ERA5 result can change the outcome: <b>NULL</b>. BH q values, condition 2 and the REVERSED check were not computed, because the ERA5 half was stopped (deviation 24).</p>
+<table><caption>Table 3. Sprint 2 primary series, NARR minus observations, 00 UTC, 1980–2017</caption>
+<tr><th>Case</th><th>Stations</th><th>Theil–Sen per year [95% CI]</th><th>Hamed–Rao p</th><th>Pettitt (p)</th><th>Step 2003 (p)</th><th>BIC preferred</th><th>Rule 1 / 3</th></tr>
+<tr><td>SBCAPE west</td><td>13</td><td>−2.75 J kg⁻¹ [−4.36, −1.23]</td><td>0.013</td><td>1997 (0.0001)</td><td>−42.3 (0.11)</td><td>constant</td><td>sign right, q not computed / fail</td></tr>
+<tr><td>SBCAPE east</td><td>7</td><td>−0.09 J kg⁻¹ [−1.49, +1.42]</td><td>0.93</td><td>1987 (0.78)</td><td>+16.2 (0.48)</td><td>constant</td><td>fail / fail</td></tr>
+<tr><td>LCL west</td><td>13</td><td>−0.97 m [−2.53, +0.55]</td><td>0.35</td><td>2005 (0.15)</td><td>−41.4 (0.06)</td><td>constant</td><td>fail / fail</td></tr>
+<tr><td>LCL east</td><td>7</td><td>+3.17 m [+1.48, +4.49]</td><td>0.003</td><td>1994 (0.004)</td><td>+26.4 (0.37)</td><td>step + trend</td><td>fail (sign) / pass</td></tr></table>
+<p class="tnote">Station-move covariate in every BIC model. Step p from a circular block bootstrap (block 5, 10,000 resamples, seed 20261109). Full BIC values in Appendix Table A3.</p>
+<figure><img src="alleyforge_methods_paper_files/fig_sprint2_primary.png" alt="Regional NARR minus sounding anomaly series for SBCAPE and LCL, west and east"><figcaption>Figure 4. Regional mean anomalies of NARR minus soundings at 00 UTC, 1980–2017 (1991–1992 missing). Black lines are Theil–Sen fits; the dotted line marks January 2003.</figcaption></figure>
+
+<h3>5.2 Sensitivity analyses</h3>
+<p>For 1980–2004, before most radiosonde-system changes, CAPE west has p = 0.13 (slope −2.76) and LCL east p = 0.0002 (slope +4.75). Without relocated stations, CAPE west has p = 0.006 (9 stations), so the trend is not carried by the movers alone. In a post-hoc check without the move covariate, BIC prefers a linear trend for CAPE west by 14.5. CAPE west is therefore the closest call, and it hinges on how relocations are modelled; the pre-registered treatment decides it. The 12 UTC sensitivity was not run (deviation 3).</p>
+
+<h3>5.3 Secondary: SRH 0–1 km</h3>
+<p>NARR SRH falls relative to soundings on both sides (Table 4, Figure 5). In the east the fall is strong (−0.43 m² s⁻² per year, p = 7 × 10⁻⁹, Pettitt break 2007) and against the dipole sign. There BIC prefers constant plus the radiosonde dummy (129.4, against 132.9 for a trend and 150.9 for a constant), which places the change at the RRS changeover rather than in NARR. Finer GPS-derived wind profiles in the observations are a plausible mechanism, but this is not tested. In the west the fall has the dipole sign, but BIC prefers a constant. SRH is outside the decision rule.</p>
+<table><caption>Table 4. Secondary: SRH 0–1 km, NARR minus observations</caption>
+<tr><th>Side</th><th>Stations</th><th>Theil–Sen per year [95% CI]</th><th>Hamed–Rao p</th><th>Pettitt (p)</th><th>Step 2003 (p)</th><th>BIC preferred</th></tr>
+<tr><td>West</td><td>13</td><td>−0.12 m² s⁻² [−0.20, −0.02]</td><td>0.017</td><td>1995 (0.056)</td><td>−2.7 (0.022)</td><td>constant</td></tr>
+<tr><td>East</td><td>7</td><td>−0.43 m² s⁻² [−0.61, −0.26]</td><td>7.4 × 10⁻⁹</td><td>2007 (0.0007)</td><td>−10.1 (0.0001)</td><td>constant + RRS</td></tr></table>
+<figure><img src="alleyforge_methods_paper_files/fig_srh_series.png" alt="Regional NARR minus sounding SRH anomaly series, west and east"><figcaption>Figure 5. Regional mean anomalies of NARR minus observed 0–1 km SRH (Bunkers right mover), 1980–2017, with Theil–Sen fits.</figcaption></figure>
+
+<h2>6. Deviations and threats to validity</h2>
+<h3>6.1 Deviations</h3>
+<p>The sprint 2 deviations file lists 24 items (Appendix Table A4). The main ones are the following.</p>
+<ul>
+<li>ERA5 was at first unavailable (items 1, 20–21, 23); ERA5 SRH was dropped, and the single-level download was stopped after 1980–1982 (item 24), so the ERA5 half was not run.</li>
+<li>MUCAPE and the 12 UTC sensitivity were not run (items 2, 3).</li>
+<li>NARR pressure levels to 350 hPa are used for the SRH profile (item 4).</li>
+<li>Reanalysis CAPE is the stored field (item 5).</li>
+<li>Station moves enter as a regional covariate in every BIC model (item 11).</li>
+<li>A model with only the radiosonde dummy counts as "constant" for condition 3 (item 10).</li>
+</ul>
+<p>Items 1–15 were committed in 5a676da before any reanalysis-minus-observation statistic was computed. Items 16–24 were added later and are dated.</p>
+<h3>6.2 Threats to validity</h3>
+<ul>
+<li><b>The reference changes too.</b> US radiosondes changed humidity reporting in 1993 (dewpoint depression was capped at 30 °C when RH &lt; 20% before then, and older records carry RH only), and moved to RRS sondes mostly in 2005–2010. LCL east's 1994 break and SRH east's 2007 break line up with these. A drift in reanalysis minus observation can come from either side.</li>
+<li><b>RRS dates are mostly assumed.</b> 19 of 20 stations use a shared 2007 dummy.</li>
+<li><b>Station relocations.</b> Four western stations moved in 1994–1997. The CAPE west decision depends on modelling them.</li>
+<li><b>The 1994 NARR 2 m anomaly.</b> It is confined to the LCL input and is not patched; its source (NARR or the OPeNDAP read) is unresolved.</li>
+<li><b>Few stations and short samples.</b> There are 7 eastern stations, 36 usable years and 8 out-of-sample years for C2, with a record 2024.</li>
+<li><b>Proxy definitions.</b> The Stage 0 proxy uses 0–3 km helicity and 10 m–500 hPa shear, so its scale differs from true-layer STP. Sprint 1 compares standardised anomalies only.</li>
+<li><b>Unexplained file rewrites.</b> Two server-side status files (<code>logs/stage_b/era5_status.json</code>, <code>term_split.json</code>) were rewritten at 20:07 CST on 9 November. The cause was found later: running the repository test suite writes both files, because the Stage B code saves to <code>logs/stage_b</code> by default, and the sprint 1 test runs took place at 20:07–20:08 CST. This is an inference from timing and a rerun that reproduced the rewrite. The files were left uncommitted and restored, and no result is read from them; baselines were checked against logged values.</li>
+<li><b>Same-author pre-registration.</b> The rules were written by the process that ran the analysis (Section 3.7). The C2 follow-up and the sprint 1 BIC table are post hoc and cannot change pre-registered outcomes.</li>
+</ul>
+
+<h2>7. Reproducibility</h2>
+<p>All scripts are deterministic and were rerun from clean output folders.</p>
+<ul>
+<li>Sprint 1: all six steps ran three times after the fixes and every output was byte-identical.</li>
+<li>Sprint 2 primary: ran four times, byte-identical (<code>results.json</code> sha256 prefix 0fee8f00 before the SRH step was enabled). One of those runs came after the ERA5 code extension.</li>
+<li>Sprint 2 SRH secondary: ran twice, byte-identical.</li>
+<li>The figures in this paper are drawn from committed results by <code>docs/build_methods_paper_figs.py</code> and were byte-identical over two runs.</li>
+</ul>
+<p>Key commits on research/sprint2-igra are listed in Appendix Table A5. Raw and interim data are not committed. IGRA2, NARR and ERA5 are public and can be downloaded again with the sprint scripts. Code written by Claude Code from written specifications: the ERA5 extraction and its monthly-request change, the ERA5 extension of the parameter step, and the figure script. All other analysis code was written by the analysis process itself.</p>
+
+<h2>8. Discussion and future work</h2>
+<p>Three pre-registered results point the same way. The NARR 95°W dipole is not easily explained as an artifact, but it is also not a persistent report signal. C2 shows that the report-trend map did not carry forward: the west relaxed to climatology while the east kept rising, which is consistent with Graber et al. (2024). C1 shows that NARR and ERA5 disagree, with a large CAPE and LCL step or ramp in the east, but the disagreement does not account for the dipole by the frozen rules. Sprint 2's radiosonde reference shows no NARR drift with the dipole sign that survives the pre-registered model choice. The two significant thermodynamic drifts either reduce to constant once known station moves are included (CAPE west) or run against the dipole (LCL east). The SRH drift in the east looks like an observing-system change. None of this is a greenhouse-attribution statement. The Stage B true-layer products stay invalid until rebuilt with the corrected SRH, and Stage C stays closed.</p>
+<p>Work remaining, in order:</p>
+<ol>
+<li>If wanted later, run the ERA5 single-level half of sprint 2 (stopped after 1980–1982; deviation 24) for BH q, condition 2, the REVERSED check and MUCAPE. The NULL outcome cannot change.</li>
+<li>Rebuild the ERA5 and NARR true-layer STP with the corrected SRH, then repeat C4.</li>
+<li>Obtain station-specific RRS dates from NWS records.</li>
+<li>Read the raw 1994 NARR 2 m fields to resolve the LCL anomaly.</li>
+<li>Run the 12 UTC sensitivity.</li>
+<li>Use a third reanalysis (e.g. MERRA-2) as an independent check on C1.</li>
+</ol>
+
+<h2>References</h2>
+<ol class="refs">
+<li>Alexandersson, H. (1986). A homogeneity test applied to precipitation data. <i>Journal of Climatology</i>, 6, 661–675. doi:10.1002/joc.3370060607</li>
+<li>Benjamini, Y., &amp; Hochberg, Y. (1995). Controlling the false discovery rate: a practical and powerful approach to multiple testing. <i>Journal of the Royal Statistical Society B</i>, 57, 289–300. doi:10.1111/j.2517-6161.1995.tb02031.x</li>
+<li>Bunkers, M. J., Klimowski, B. A., Zeitler, J. W., Thompson, R. L., &amp; Weisman, M. L. (2000). Predicting supercell motion using a new hodograph technique. <i>Weather and Forecasting</i>, 15, 61–79. doi:10.1175/1520-0434(2000)015&lt;0061:PSMUAN&gt;2.0.CO;2</li>
+<li>Diffenbaugh, N. S., Scherer, M., &amp; Trapp, R. J. (2013). Robust increases in severe thunderstorm environments in response to greenhouse forcing. <i>PNAS</i>, 110, 16361–16366. doi:10.1073/pnas.1307758110</li>
+<li>Durre, I., Yin, X., Vose, R. S., Applequist, S., &amp; Arnfield, J. (2018). Enhancing the data coverage in the Integrated Global Radiosonde Archive. <i>Journal of Atmospheric and Oceanic Technology</i>, 35, 1753–1770. doi:10.1175/JTECH-D-17-0223.1</li>
+<li>Gensini, V. A., &amp; Brooks, H. E. (2018). Spatial trends in United States tornado frequency. <i>npj Climate and Atmospheric Science</i>, 1. doi:10.1038/s41612-018-0048-2</li>
+<li>Gensini, V. A., Mote, T. L., &amp; Brooks, H. E. (2014). Severe-thunderstorm reanalysis environments and collocated radiosonde observations. <i>Journal of Applied Meteorology and Climatology</i>, 53, 742–751. doi:10.1175/JAMC-D-13-0263.1</li>
+<li>Graber, M., Trapp, R. J., &amp; Wang, Z. (2024). The regionality and seasonality of tornado trends in the United States. <i>npj Climate and Atmospheric Science</i>, 7. doi:10.1038/s41612-024-00698-y</li>
+<li>Hamed, K. H., &amp; Ramachandra Rao, A. (1998). A modified Mann-Kendall trend test for autocorrelated data. <i>Journal of Hydrology</i>, 204, 182–196. doi:10.1016/S0022-1694(97)00125-X</li>
+<li>Hersbach, H., Bell, B., Berrisford, P., et al. (2020). The ERA5 global reanalysis. <i>Quarterly Journal of the Royal Meteorological Society</i>, 146, 1999–2049. doi:10.1002/qj.3803</li>
+<li>Künsch, H. R. (1989). The jackknife and the bootstrap for general stationary observations. <i>Annals of Statistics</i>, 17, 1217–1241. doi:10.1214/aos/1176347265</li>
+<li>Mann, H. B. (1945). Nonparametric tests against trend. <i>Econometrica</i>, 13, 245–259. doi:10.2307/1907187</li>
+<li>May, R. M., Goebbert, K. H., Thielen, J. E., et al. (2022). MetPy: a meteorological Python library for data analysis and visualization. <i>Bulletin of the American Meteorological Society</i>, 103, E2273–E2284. doi:10.1175/BAMS-D-21-0125.1</li>
+<li>Mesinger, F., DiMego, G., Kalnay, E., et al. (2006). North American Regional Reanalysis. <i>Bulletin of the American Meteorological Society</i>, 87, 343–360. doi:10.1175/BAMS-87-3-343</li>
+<li>Pettitt, A. N. (1979). A non-parametric approach to the change-point problem. <i>Applied Statistics</i>, 28, 126–135. doi:10.2307/2346729</li>
+<li>Schwarz, G. (1978). Estimating the dimension of a model. <i>Annals of Statistics</i>, 6, 461–464. doi:10.1214/aos/1176344136</li>
+<li>Sen, P. K. (1968). Estimates of the regression coefficient based on Kendall's tau. <i>Journal of the American Statistical Association</i>, 63, 1379–1389. doi:10.1080/01621459.1968.10480934</li>
+<li>Taszarek, M., Pilguj, N., Allen, J. T., Gensini, V., Brooks, H. E., &amp; Szuster, P. (2021). Comparison of convective parameters derived from ERA5 and MERRA-2 with rawinsonde data over Europe and North America. <i>Journal of Climate</i>, 34, 3211–3237. doi:10.1175/JCLI-D-20-0484.1</li>
+<li>Thompson, R. L., Edwards, R., Hart, J. A., Elmore, K. L., &amp; Markowski, P. (2003). Close proximity soundings within supercell environments obtained from the Rapid Update Cycle. <i>Weather and Forecasting</i>, 18, 1243–1261. doi:10.1175/1520-0434(2003)018&lt;1243:CPSWSE&gt;2.0.CO;2</li>
+<li>Wilks, D. S. (2016). "The stippling shows statistically significant grid points": how research results are routinely overstated and overinterpreted, and what to do about it. <i>Bulletin of the American Meteorological Society</i>, 97, 2263–2273. doi:10.1175/BAMS-D-15-00267.1</li>
+<li>Yue, S., Pilon, P., Phinney, B., &amp; Cavadias, G. (2002). The influence of autocorrelation on the ability to detect trend in hydrological series. <i>Hydrological Processes</i>, 16, 1807–1829. doi:10.1002/hyp.1095</li>
+</ol>
+<p class="tnote">All DOIs were resolved against Crossref on 10 November 2026. The OpenTimestamps protocol is described at opentimestamps.org.</p>
+
+<h2 class="pb">Appendix A. Key tables</h2>
+<table><caption>Table A1. Sprint 1 baselines (recomputed against logged)</caption>
+<tr><th>Quantity</th><th>Recomputed</th><th>Logged</th><th>Check</th></tr>
+<tr><td>Proxy STP slope west / east</td><td>−0.15414 / +0.43205</td><td>−0.15414 / +0.43205</td><td>pass</td></tr>
+<tr><td>ERA5 vs proxy climatology r / slope r</td><td>+0.80051 / +0.12774</td><td>+0.80051 / +0.12774</td><td>pass</td></tr>
+<tr><td>Proxy CAPE factor slope west / east</td><td>−0.24756 / +0.49035</td><td>−0.24756 / +0.49035</td><td>pass</td></tr>
+<tr><td>Proxy LCL factor slope west / east</td><td>−0.42534 / +0.19604</td><td>−0.42534 / +0.19604</td><td>pass</td></tr></table>
+<p class="tnote">The ERA5 correlations reproduce a diagnosis made on a product later found to be defective (Section 3.1).</p>
+
+<table><caption>Table A2. Sprint 1 C1, post-hoc BIC on D(t), 1980–2017 (lower is better)</caption>
+<tr><th>Series</th><th>Constant</th><th>Step 2003</th><th>Linear trend</th><th>Step + trend</th><th>Gap to next best</th></tr>
+<tr><td>CAPE west</td><td>−31.2</td><td>−35.3</td><td>−36.0</td><td>−32.8</td><td>0.7</td></tr>
+<tr><td>CAPE east</td><td>−0.9</td><td>−31.0</td><td>−31.8</td><td>−32.7</td><td>0.9</td></tr>
+<tr><td>LCL west</td><td>−41.6</td><td>−41.3</td><td>−38.7</td><td>−39.3</td><td>0.4</td></tr>
+<tr><td>LCL east</td><td>21.7</td><td>6.7</td><td>19.7</td><td>4.6</td><td>2.1</td></tr></table>
+
+<table><caption>Table A3. Sprint 2 BIC, NARR series (station-move covariate in every model)</caption>
+<tr><th>Model</th><th>CAPE W</th><th>CAPE E</th><th>LCL W</th><th>LCL E</th></tr>
+<tr><td>Constant</td><td>271.5</td><td>282.2</td><td>295.4</td><td>297.1</td></tr>
+<tr><td>Constant + RRS</td><td>273.4</td><td>285.8</td><td>297.0</td><td>297.9</td></tr>
+<tr><td>Linear trend</td><td>274.5</td><td>285.8</td><td>299.0</td><td>288.4</td></tr>
+<tr><td>Linear trend + RRS</td><td>276.8</td><td>289.4</td><td>296.9</td><td>288.9</td></tr>
+<tr><td>Step 2003</td><td>274.8</td><td>284.8</td><td>296.3</td><td>298.9</td></tr>
+<tr><td>Step 2003 + RRS</td><td>273.0</td><td>286.8</td><td>299.7</td><td>301.5</td></tr>
+<tr><td>Step + trend</td><td>275.6</td><td>285.9</td><td>296.8</td><td>281.0</td></tr>
+<tr><td>Step + trend + RRS</td><td>276.4</td><td>288.9</td><td>296.7</td><td>284.1</td></tr></table>
+
+<table><caption>Table A4. Sprint 2 deviations and interpretations (summary)</caption>
+<tr><th>#</th><th>Item</th><th>When</th></tr>
+<tr><td>1–3</td><td>ERA5 initially unavailable; MUCAPE and 12 UTC sensitivity not run</td><td>before statistics</td></tr>
+<tr><td>4</td><td>NARR pressure levels 1000–350 hPa for the SRH profile</td><td>before statistics</td></tr>
+<tr><td>5–9</td><td>Stored NARR CAPE; LCL method; dewpoint from RH before 1993; heights; NARR SRH profile</td><td>before statistics</td></tr>
+<tr><td>10–12</td><td>Rule 3 reading; moves as known breaks; RRS dates (Denver only, else 2007)</td><td>before statistics</td></tr>
+<tr><td>13–15</td><td>Station anomalies and regional series; step bootstrap method; station count 13 W / 7 E</td><td>before statistics</td></tr>
+<tr><td>16–19</td><td>ERA5 extraction choices; MUCAPE definition; ERA5 SRH profile; SRH step held off for reruns</td><td>10 Nov 04:50, before ERA5 data</td></tr>
+<tr><td>20–22</td><td>Monthly ERA5 pressure requests; sequential CDS requests; NARR SRH run with ERA5 off</td><td>10 Nov 15:30</td></tr>
+<tr><td>23</td><td>ERA5 pressure levels and ERA5 SRH dropped (CDS queue); single levels continue</td><td>10 Nov 19:55</td></tr>
+<tr><td>24</td><td>ERA5 single-level download stopped by the author after 1980–1982; sprint closes on the NARR-half NULL</td><td>10 Nov 23:00</td></tr></table>
+
+<table><caption>Table A5. Key commits (branch research/sprint2-igra and ancestors)</caption>
+<tr><th>Commit</th><th>Content</th></tr>
+<tr><td>9e020e5</td><td>Sprint 1 pre-registration (sha256 f0df18db…3635)</td></tr>
+<tr><td>e7f0cdf</td><td>Sprint 1 results: C2 NULL, C1 PARTIAL, C4 UNAVAILABLE; SRH defect found</td></tr>
+<tr><td>750912a</td><td>SRH sign fix and tests; Hamed–Rao fallback; C1 post-hoc BIC; 1994 probe</td></tr>
+<tr><td>b9b1132</td><td>C2 post-hoc rule (sha256 17b0e2ea…0972), committed before running</td></tr>
+<tr><td>8260d22</td><td>Sprint 1 fixes rerun and report v2</td></tr>
+<tr><td>1eada53</td><td>Sprint 2 pre-registration (sha256 e0fead6d…2194), before any download</td></tr>
+<tr><td>5a676da</td><td>Sprint 2 pipeline, station list and deviations 1–15, before any test statistic</td></tr>
+<tr><td>c88f178</td><td>Sprint 2 NARR half: NULL</td></tr>
+<tr><td>7b06450</td><td>SRH secondary; monthly ERA5 requests</td></tr>
+<tr><td>f40b3db</td><td>Deviation 23: ERA5 pressure levels dropped</td></tr>
+<tr><td>2e13504</td><td>This paper, first version</td></tr></table>
+
+<table><caption>Table A6. Selected IGRA2 stations</caption>
+<tr><th>Side</th><th>Stations (WMO index)</th></tr>
+<tr><td>West (13)</td><td>Dodge City 72451, North Platte 72562, Rapid City 72662, Albuquerque 72365, Bismarck 72764, Topeka 72456, Valley NE 72558, Santa Teresa 72364, Grand Junction 72476, Amarillo 72363, Midland 72265, Denver 72469, Del Rio 72261</td></tr>
+<tr><td>East (7)</td><td>Nashville 72327, Little Rock 72340, Jackson 72235, Lake Charles 72240, Pittsburgh 72520, Green Bay 72645, Charleston SC 72208</td></tr></table>
+</body></html>

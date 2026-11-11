@@ -1,0 +1,109 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><title>AlleyForge sprint 2 report: IGRA radiosonde test of the 95°W dipole (NARR half, SRH secondary)</title><style>
+@page { size: A4; margin: 22mm 20mm 22mm 20mm; }
+body { font-family: "DejaVu Serif", serif; font-size: 10pt; line-height: 1.42; color:#111; }
+h1,h2,h3,.tb { font-family: "DejaVu Sans", sans-serif; }
+h1 { text-align:center; font-size: 21pt; margin: 30px 0 6px; }
+.sub { text-align:center; font-family:"DejaVu Sans"; font-size:10.5pt; color:#333; margin:2px 0; }
+.status { text-align:center; font-family:"DejaVu Sans"; font-weight:bold; font-size:10pt; margin:8px 0 18px; color:#7a1f1f;}
+h2 { font-size: 14pt; margin: 22px 0 6px; border-bottom: 1px solid #999; padding-bottom: 2px; page-break-after: avoid; }
+h3 { font-size: 11pt; margin: 14px 0 4px; page-break-after: avoid; }
+code { font-family: "DejaVu Sans Mono", monospace; font-size: 8.6pt; background:#f3f3f3; padding:0 2px; }
+table { border-collapse: collapse; width: 100%; margin: 8px 0 10px; font-size: 8.6pt; page-break-inside: avoid; }
+th, td { border: 1px solid #777; padding: 3px 5px; vertical-align: top; text-align:left; }
+th { background: #d9d9d9; font-family:"DejaVu Sans"; }
+figure { margin: 10px 0; text-align:center; page-break-inside: avoid; }
+figure img { max-width: 100%; }
+figcaption { font-size: 8.6pt; color:#333; text-align:left; margin-top:3px; }
+.toc a { color:#123d7a; text-decoration:none; } .toc li { margin: 1px 0; }
+.box { border:1px solid #777; background:#f6f6f6; padding:6px 9px; margin:8px 0; }
+.small { font-size:8.6pt; color:#444; }
+.copy { text-align:center; font-size:8pt; color:#555; margin-top: 18px;}
+a { color:#123d7a; }
+.pb { page-break-before: always; }
+</style></head><body>
+<h1>AlleyForge sprint 2 report: radiosonde test of the 95°W dipole</h1>
+<p class="sub">Pre-registered IGRA test: NARR minus soundings at 00 UTC, 1980–2017 (NARR half and SRH secondary; ERA5 half queued)</p>
+<p class="sub">Project: AlleyForge (martialsystems/tornado_alley_pinn) &middot; branch research/sprint2-igra on a Windows workstation</p>
+<p class="sub">Date: Tuesday 10 November 2026</p>
+<p class="status">Status: draft for author review &middot; interim, revised 10 Nov 15:35 CST: NARR half and SRH secondary complete, ERA5 queued</p>
+
+<h2 id="s1">1. Summary</h2>
+<div class="box">
+<p><b>Outcome by the frozen rules: NULL.</b> No variable on either side meets the pre-registered "NARR artifact supported" rule. This is settled from the NARR half alone: each of the four cases fails a rule that uses only NARR, so no ERA5 result can change it.</p>
+<ul>
+<li><b>CAPE west:</b> NARR CAPE falls against the soundings by −2.75 J kg⁻¹ per year (95% CI −4.36 to −1.23; Hamed–Rao p = 0.013), the direction that would create the western half of the dipole. It fails rule 3: once station moves enter as known breaks, BIC prefers the constant model.</li>
+<li><b>CAPE east:</b> no trend (p = 0.93).</li>
+<li><b>LCL west:</b> no trend (p = 0.35).</li>
+<li><b>LCL east:</b> a significant trend (+3.17 m per year, p = 0.003) but in the opposite direction: it lowers NARR's LCL factor in the east, against the dipole.</li>
+</ul>
+<p><b>The CAPE-west result is fragile.</b> Without the station-move covariate (a post-hoc check), BIC would prefer a trend and CAPE west would then depend on ERA5 and the BH q. The trend also holds in the 9 western stations that never moved (p = 0.006).</p>
+<p><b>SRH secondary (not part of the rule):</b> NARR 0–1 km SRH falls against the soundings on both sides (west −0.12, east −0.43 m² s⁻² per year). The east fall is against the dipole and fits best as a step at the radiosonde replacement (RRS) changeover.</p>
+<p><b>Not done:</b> ERA5. The Copernicus key now works on the workstation, but the downloads are queued at the CDS, so the BH q values, the REVERSED check and MUCAPE are still missing.</p>
+</div>
+
+<h2 id="s2">2. Pre-registration and what was run</h2>
+<ul>
+<li>Pre-registration: <code>logs/research/sprint2/igra_preregistration.md</code>, sha256 <code>e0fead6d199e6a2151f8bc2032b030c21c1755f8f0f4e494c453a9b3968e2194</code>, commit 1eada53 (9 Nov 2026), unchanged.</li>
+<li>Deviations and interpretations: <code>deviations_2026-11-10.md</code>, committed in 5a676da at 04:03 CST with the pipeline and the station list, before any reanalysis-minus-observation statistic was computed. The main ones are: ERA5 missing; reanalysis CAPE taken from the stored field (section 3) rather than recomputed; MUCAPE and the 12 UTC sensitivity not run; station moves entered as a regional covariate in every BIC model; a model with only the radiosonde dummy counted as "constant" for rule 3.</li>
+<li>Disclosure: the pre-registration, the deviations file and the analysis code were written by the same automated process that ran the analysis. The ERA5 extraction script and the ERA5 extension of the parameter code were written by Claude Code on the workstation from a written specification. Claude Code also changed the ERA5 script to request pressure levels monthly after the CDS rejected yearly requests (deviation 20). ERA5 single levels for 1980 have been extracted; the rest are queued.</li>
+</ul>
+
+<h2 id="s3">3. Stations</h2>
+<p>The rule (a 00 UTC sounding reaching 500 hPa on at least 80% of days in at least 34 of 38 years) was applied to the 31 IGRA2 stations in 28–48°N, 80–110°W whose records span the period. It leaves <b>13 stations west and 7 east</b> of 95°W. East is below the planned 10, so it is reported and run, as section 4 allows (6 or more). No station has more than 36 qualifying years: US records have almost no soundings in 1991–1992, so those two years are missing from every series. Several long eastern records qualify only from about 1995, when their metadata show a station move; the rule is applied as written.</p>
+<figure><img src="fig_stations.png" alt="Map of candidate and selected IGRA stations either side of 95W"><figcaption>Figure 1. IGRA2 candidate stations. Filled markers are selected (blue west, red east of 95°W); open markers failed the availability rule. The dashed line is 95°W.</figcaption></figure>
+
+<h2 id="s4">4. Data and matching</h2>
+<ul>
+<li>IGRA2 period-of-record files for the 31 candidates: 2.71 GB downloaded (kept on the workstation under <code>data/raw/igra</code>, not committed). 258,686 00 UTC soundings for 1980–2017 at the 20 selected stations; 219,641 pass the CAPE/LCL level rules and 214,434 the wind rules.</li>
+<li>NARR 00 UTC <code>cape</code>, <code>air.2m</code>, <code>dpt.2m</code> and 10 m winds for 1980–2017 (1994 included), read over OPeNDAP from NOAA PSL one box per file and cut to the nearest grid point of each station. Roughly 0.7 GB was transferred for these fields; the kept point extracts are 18 MB.</li>
+<li>Per sounding (MetPy 1.7.1): SBCAPE, LCL height (MetPy <code>lcl</code>, then hypsometric height) and SRH 0–1 km with the Bunkers right-mover motion and the Davies-Jones sign (the sprint 1 sign tests pass). NARR CAPE is the stored surface-based field; NARR LCL uses the same LCL code with the observed surface pressure.</li>
+<li>Series: for each station-year with at least 120 matched pairs, the mean of NARR minus observation; station anomalies about the station's own mean; regional means of the anomalies on each side.</li>
+</ul>
+
+<h2 id="s5">5. Results</h2>
+<table><tr><th>Variable, side</th><th>Stations</th><th>Theil-Sen trend per year [95% CI]</th><th>Hamed–Rao p</th><th>Step at 2003 (p)</th><th>Pettitt break (p)</th><th>BIC-preferred</th></tr>
+<tr><td>CAPE west</td><td>13</td><td>−2.75 J kg⁻¹ [−4.36, −1.23]</td><td>0.013</td><td>−42.3 (0.11)</td><td>1997 (0.0001)</td><td>constant + moves</td></tr>
+<tr><td>CAPE east</td><td>7</td><td>−0.09 J kg⁻¹ [−1.49, +1.42]</td><td>0.93</td><td>+16.2 (0.48)</td><td>1987 (0.78)</td><td>constant</td></tr>
+<tr><td>LCL west</td><td>13</td><td>−0.97 m [−2.53, +0.55]</td><td>0.35</td><td>−41.4 (0.06)</td><td>2005 (0.15)</td><td>constant + moves</td></tr>
+<tr><td>LCL east</td><td>7</td><td>+3.17 m [+1.48, +4.49]</td><td>0.003</td><td>+26.4 (0.37)</td><td>1994 (0.004)</td><td>step + trend</td></tr></table>
+<figure><img src="fig_series.png" alt="Regional NARR minus sounding anomaly series for CAPE and LCL, west and east"><figcaption>Figure 2. Regional mean anomalies of NARR minus soundings, 1980–2017 (1991–1992 missing). Black lines are Theil-Sen fits; the dotted line marks January 2003.</figcaption></figure>
+
+<h3>Secondary: SRH 0–1 km</h3>
+<p>Computed after the NARR pressure-level download finished; 214,434 soundings valid for SRH. Not part of the decision rule.</p>
+<table><tr><th>Side</th><th>Stations</th><th>Theil-Sen trend per year [95% CI]</th><th>Hamed–Rao p</th><th>Step at 2003 (p)</th><th>Pettitt break (p)</th><th>BIC-preferred</th></tr>
+<tr><td>West</td><td>13</td><td>−0.12 m² s⁻² [−0.20, −0.02]</td><td>0.017</td><td>−2.7 (0.022)</td><td>1995 (0.056)</td><td>constant + moves</td></tr>
+<tr><td>East</td><td>7</td><td>−0.43 m² s⁻² [−0.61, −0.26]</td><td>7 × 10⁻⁹</td><td>−10.1 (0.0001)</td><td>2007 (0.0007)</td><td>constant + RRS</td></tr></table>
+<p>In the east the fall is against the dipole sign, and BIC puts it on the RRS changeover of the late 2000s rather than on a trend, so it may come from the observations (finer GPS wind profiles). In the west the fall has the dipole sign but BIC prefers a constant.</p>
+
+<h2 id="s6">6. Decision by the pre-registered rules</h2>
+<p>A variable on one side counts as "NARR artifact supported" only if (1) the NARR-minus-observation trend has BH q ≤ 0.10 with the sign that pushes NARR's STP factor toward the dipole (up in the east, down in the west), (2) the ERA5 trend for the same case has q > 0.10, and (3) the NARR BIC-preferred model is not constant. Because q ≥ p, a NARR p above 0.10 or the wrong sign fails rule 1 whatever ERA5 shows.</p>
+<table><tr><th>Case</th><th>Rule 1 (trend, sign)</th><th>Rule 2 (ERA5 flat)</th><th>Rule 3 (BIC)</th><th>Supported</th></tr>
+<tr><td>CAPE west</td><td>pending q (p = 0.013, sign right)</td><td>pending</td><td>fail</td><td>no</td></tr>
+<tr><td>CAPE east</td><td>fail (p = 0.93)</td><td>pending</td><td>fail</td><td>no</td></tr>
+<tr><td>LCL west</td><td>fail (p = 0.35)</td><td>pending</td><td>fail</td><td>no</td></tr>
+<tr><td>LCL east</td><td>fail (sign opposite)</td><td>pending</td><td>pass</td><td>no</td></tr></table>
+<p><b>Outcome: NULL</b> (POSITIVE needs support on both sides, PARTIAL on one).</p>
+
+<h2 id="s7">7. Points that need care</h2>
+<ul>
+<li><b>CAPE west depends on the move covariate.</b> Four of the 13 western stations moved in 1994–1997, close to the 1997 Pettitt break. With the moves in the model (fixed in the deviations file before results), BIC prefers constant: 271.5 against 274.5 for the trend. Post hoc, without the moves term, the trend is preferred by 14.5. The trend in the 9 never-moved stations (p = 0.006, slope −3.7 J kg⁻¹ per year by Sen's index slope) argues against the moves explaining all of it. This is reported, not used to change the outcome.</li>
+<li><b>LCL east may be an observation-side change.</b> Its break near 1994 matches US radiosonde humidity changes: a 1993 algorithm change (dewpoint depression was capped at 30 °C when RH &lt; 20%) and older records that carry RH, not dewpoint depression. Its direction opposes the dipole either way.</li>
+<li><b>No 2003-centred step against the soundings.</b> The 2003 step tests give p = 0.06–0.48. Sprint 1's NARR-versus-ERA5 step at 2003 does not appear here as a NARR-versus-sounding step.</li>
+<li>Sensitivity (does not change the decision): 1980–2004 gives CAPE west p = 0.13 and LCL east p = 0.0002; dropping relocated stations gives CAPE west p = 0.006 and LCL west p = 0.12.</li>
+<li>The nearest NARR point to Charleston is over water (surface height 0 m), which biases its NARR LCL low. A constant bias does not affect the trend tests.</li>
+</ul>
+
+<h2 id="s8">8. Not done and next steps</h2>
+<ul>
+<li><b>ERA5 half (queued).</b> Credentials and <code>cdsapi</code> are installed on the workstation and 1980 single levels are done. The CDS accepts one request at a time per dataset, so 37 yearly single-level and 456 monthly pressure-level requests run in sequence in the background; time depends on the CDS queue (likely many hours for single levels, possibly days for pressure levels). Then <code>03_params.py</code> and <code>04_tests.py</code>.</li>
+<li><b>NARR pressure-level download</b> (for SRH) finished after a rate-limit failure and an automatic restart; see the progress note.</li>
+<li>12 UTC sensitivity not run (deviation 3).</li>
+</ul>
+
+<h2 id="s9">9. Reproducibility</h2>
+<p>Parameters and tests ran three times (two scratch folders and the final folder), with the NARR SRH step held off so all three runs saw the same inputs. All 20 station parameter files and <code>results.json</code> were byte-identical across the runs (results sha256 starts 0fee8f00679fce2e). A fourth run after Claude Code's ERA5 extension gave identical outputs again, so the extension does not change the NARR results. The SRH secondary was run twice with identical inputs and gave byte-identical outputs; the primary numbers are unchanged by it.</p>
+
+<h2 id="s10">10. Files</h2>
+<p>Scripts: <code>scripts/research/sprint2/</code> (s2lib, 01_igra, 02_narr, 03_params, 04_tests, 05_era5). Outputs: <code>logs/research/sprint2/</code> (stations.json, narr_points.json, results.json, results.md, deviations_2026-11-10.md, progress note and this report). Raw and interim data stay under <code>data/</code>, which git ignores.</p>
+<p class="copy">© 2026 Martial Systems LLC</p>
+</body></html>
