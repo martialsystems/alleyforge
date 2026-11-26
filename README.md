@@ -4,7 +4,7 @@
 
 Samuel Wagner · Martial Systems LLC
 
-[Methods paper (PDF)](docs/alleyforge_methods_paper.pdf) · [Scoping review (PDF)](docs/literature-path.pdf) · [Results](logs/research/sprint2/results.md) · [Status](logs/research/STATUS.md)
+[Methods paper (PDF)](docs/alleyforge_methods_paper.pdf) · [Scoping review (PDF)](docs/literature-path.pdf) · [Results](logs/research/sprint2/results.md) · [Status](logs/research/STATUS.md) · [Project page](https://martialsys.net/alleyforge)
 
 ---
 
