@@ -177,7 +177,7 @@ The full reference list is in the methods paper.
 
 ## Licence
 
-Code and documents are released under the [MIT License](LICENSE). Copyright (c) 2026 Martial Systems LLC. Third-party data retain their own terms (see *Data availability*).
+Code and documents are released under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE). Copyright (c) 2026 Martial Systems LLC. Third-party data retain their own terms (see *Data availability*).
 
 ## Contact
 
