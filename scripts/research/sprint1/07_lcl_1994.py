@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Investigate the 1994 proxy LCL anomaly from local files only (no downloads)."""
 import json
 import re

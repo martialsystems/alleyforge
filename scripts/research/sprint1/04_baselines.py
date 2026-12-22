@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Sprint 1 baselines that must reproduce. Reads repo outputs; writes only to the sprint1 folder."""
 from __future__ import annotations
 

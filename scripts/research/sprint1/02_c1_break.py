@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """C1: step at 2003 in NARR-proxy minus ERA5 (CAPE, LCL factors), 1980-2017. Pre-registered.
 
 NARR here is the Stage 0 proxy. NARR-true is not used (SRH sign defect, see 00_srh_sign_check.py).

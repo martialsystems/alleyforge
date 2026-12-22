@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """NARR true 0-1 km SRH and 0-6 km BWD from pressure-level u, v, Z.
 
 Stage 0 stays frozen on the hlcy / 10 m-500 hPa proxies. This path pulls

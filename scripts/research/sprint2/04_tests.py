@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Sprint 2 step 4: regional reanalysis-minus-sounding series, tests and decision (prereg s6-s8).
 
 Usage: 04_tests.py [params_dir] [out_json]

@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """C2: does the 1979-2017 SPC report trend map beat climatology on 2018-2025? Pre-registered."""
 from __future__ import annotations
 

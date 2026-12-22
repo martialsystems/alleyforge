@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """C2 post-hoc follow-up: mean-anchored Theil-Sen forecast. See c2_posthoc_prereg.md. Original C2 NULL stands."""
 from __future__ import annotations
 

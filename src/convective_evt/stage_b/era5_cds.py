@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Month-at-a-time CDS ingest: retrieve, reduce, delete raw files.
 
 One CONUS month of 3-hourly single-level + pressure-level fields is pulled,

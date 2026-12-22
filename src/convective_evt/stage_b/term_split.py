@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Theil-Sen of STP factor fields. Documentation for the later three-way compare.
 
 Not a new Stage B gate. Not a promotion. ERA5 annual files on disk are the

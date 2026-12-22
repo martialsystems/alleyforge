@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """SRH sign convention: Davies-Jones (1990) / MetPy. Veering hodograph -> positive SRH."""
 import sys
 from pathlib import Path

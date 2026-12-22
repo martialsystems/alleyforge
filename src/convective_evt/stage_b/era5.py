@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """ERA5 annual STP cubes. CDS area-subset is the intended ingest.
 
 ARCO zarr is public but chunked globally (~150 MB per hour per 3-D field).

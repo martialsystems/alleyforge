@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """ERA5 vs frozen NARR-proxy STP: climatology vs Theil-Sen dipole.
 
 Stage B complete requires west < 0 < east on ERA5. This module measures

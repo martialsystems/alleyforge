@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Shared code for the sprint 2 IGRA radiosonde test (logs/research/sprint2/igra_preregistration.md)."""
 from __future__ import annotations
 

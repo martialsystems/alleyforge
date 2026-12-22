@@ -1,6 +1,6 @@
 # Sprint 2 results: radiosonde (IGRA) test of the 95°W dipole, NARR half
 
-Copyright (c) 2026 Martial Systems LLC. Released under the MIT License.
+Copyright (c) 2026 Martial Systems LLC. Released under the MIT + NO CLAUDE License (MITNC-1.0).
 
 Run 10 November 2026 (CST) on a Windows workstation. Pre-registration
 `igra_preregistration.md` (sha256 `e0fead6d…2194`, commit 1eada53), unchanged.

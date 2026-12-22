@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Sprint 2 step 2: NARR 00 UTC values at the selected stations' nearest grid points, 1980-2017.
 
 One OpenDAP request per file reads a box around all stations at 00 UTC only; the station

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """CDS CONUS ingest: month in, 1° annual cube out, raw 3-hourly deleted.
 
 Requires ~/.cdsapirc (url + personal access token). Accept the ERA5

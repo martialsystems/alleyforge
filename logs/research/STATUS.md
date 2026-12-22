@@ -1,6 +1,6 @@
 # Research sprint status
 
-Copyright (c) 2026 Martial Systems LLC. Released under the MIT License.
+Copyright (c) 2026 Martial Systems LLC. Released under the MIT + NO CLAUDE License (MITNC-1.0).
 
 Updated 10 November 2026, about 23:00 CST. Times are US Central.
 

@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Sprint 1 check: sign convention of stage_b.layers.srh_layer.
 
 Davies-Jones (1990) / MetPy convention: SRH = sum[(u_{i+1}-cx)(v_i-cy) - (u_i-cx)(v_{i+1}-cy)],

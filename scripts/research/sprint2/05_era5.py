@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Sprint 2 step 5: ERA5 00 UTC values at the selected stations' nearest 0.25-degree grid points, 1980-2017.
 
 Per year, one Copernicus CDS request for single levels (raw file single_YYYY.nc) and twelve monthly

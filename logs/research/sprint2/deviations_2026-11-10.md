@@ -1,6 +1,6 @@
 # Sprint 2 deviations and interpretations, 10 November 2026
 
-Copyright (c) 2026 Martial Systems LLC. Released under the MIT License.
+Copyright (c) 2026 Martial Systems LLC. Released under the MIT + NO CLAUDE License (MITNC-1.0).
 
 The pre-registration (`igra_preregistration.md`, sha256 `e0fead6d…2194`, commit 1eada53) is
 unchanged. Everything below was decided while implementing it, before any

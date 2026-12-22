@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Sprint 2 step 3: per-sounding parameters with MetPy, observed and NARR (and ERA5) at matched 00 UTC times.
 
 Observed: SBCAPE, SBLCL height, SRH 0-1 km (Bunkers right mover). NARR: stored surface CAPE,

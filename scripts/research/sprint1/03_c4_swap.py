@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """C4: annual-index swap attribution (plan T5), 1980-2017. Pre-registered. Descriptive."""
 from __future__ import annotations
 

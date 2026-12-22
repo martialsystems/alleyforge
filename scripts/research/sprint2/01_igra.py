@@ -1,4 +1,4 @@
-# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: MIT
+# Copyright (c) 2026 Martial Systems LLC. SPDX-License-Identifier: LicenseRef-MITNC-1.0
 """Sprint 2 step 1: download IGRA2 por files, keep 00 UTC 1980-2017, apply the station rule (prereg s4)."""
 from __future__ import annotations
 
